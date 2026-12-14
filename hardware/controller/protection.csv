@@ -1,0 +1,28 @@
+Ref,Function,Selected_for_E1G,Quantity,Design_basis,Before_release
+F0,Pack lead upstream of J1,Littelfuse 0526050.ZXISOP,1,50 A bolt-down 10 kA at 500 VDC,Off board required at battery verify cable and BMS selectivity and enclosure
+F1,Charge,Schurter 3403.0282.23,1,6.3 A time lag 1.5 kA at 125 VDC,4 A charge and D1 reverse isolation only
+F2 F3 F4 F5,Leg branches,SETsafe SCF520P 20 A,4,20 A fast / 5 kA at 250 VDC,Check leg cable I2t and 3-drive current envelope at hot ambient
+F6,12 V input,SETsafe SCF520P 12.5 A,1,12.5 A fast / 5 kA at 250 VDC,Below prior 15 A choice. Validate cold start and obtain converter approval
+F7,5 V input,SETsafe SCF520P 10 A,1,10 A fast / 5 kA at 250 VDC,Confirm fast-fuse equivalence with converter supplier
+F8,Standby input,SETsafe SCF520P 2 A,1,2 A fast / 5 kA at 250 VDC,Validate cold plug and short circuit
+F11,Vacuum,SETsafe SCF520P 6.3 A,1,6.3 A fast / 5 kA at 250 VDC,Measure startup stall and cable fault
+F12,Pi,Schurter 3403.0283.23,1,8 A time lag 125 VDC,5 A loaded voltage and fault at converter current limit
+F13 F14 F15,Isolated bias,Schurter 3403.0271.23,3,500 mA time lag 250 VDC,Converter current limit and cold start
+R1 R11,Main and drive shunt,Vishay WSLP3921L500FEA,2,0.5 milliohm 1 percent 9 W nominal,Calibrate Kelvin taps after reflow and check terminal temperature
+U35 U36,Signed monitoring,TI INA228AIDGSR,2,Separate shunt and bus measurement,Check alert capture and transient headroom
+U28,Fast forward trip,TI INA293A1IDBVR,1,20 V per V version A pinout,Measure saturation recovery and trip delay
+U29 U46,Fast trip and voltage match,TI TLV3201AIDBVR,2,Hardware veto,Check propagation corners and ground bounce
+Q1-Q10 Q12 Q13,Drive precharge dump residual and vacuum,Infineon IPT015N10N5,12,100 V TOLL,Verify dynamic sharing and pulsed SOA at hot case
+U1 U2 U7,Isolated drive gating,TI UCC5350SBD,3,15 V split outputs,Scope gate waveforms and UVLO
+U53 U54 U55,Isolated gate bias,TRACO TMR 1-0513,3,Regulated 15 V,Startup and supply droop
+U6,Brake gate,Microchip TC4420COA,1,Independent drive-side 12 V,Power loss and comparator startup
+D1 D4 D10 D11 D12,Charge and commutation,ST STPS30100ST,5,100 V A K A live tab,Check surge reversal thermal rise and tab insulation
+D3,Input reverse shunt,ST STPS61H100CT,1,100 V common cathode,No reverse-connection survival credit
+D2,Backup pack transient clamp,Littelfuse SMCJ58A,1,58 V stand-off,Do not credit as 60 V bus limit
+D5,Illuminator protection,1N5343B,1,7.5 V axial,Open load and dissipation
+D6,Discharge gate clamp,Diodes SMAZ12-13-F,1,12 V,Verify Vgs over temperature
+D7 D8 D9,Gate clamps,Diodes SMAZ16-13-F,3,16 V nominal,Verify actual tolerance dynamic resistance and leakage at 15 V
+D13,Standby rail blocking,ST STPS2H100A,1,100 V,Startup and pulse current
+J19 external,Precharge,TE HSC1001R0F 5-1625999-6,1,1 ohm 1 percent 150 J qualification at 25 ms,Unfused. Independent thermal shutdown plus pulse and lead fault qualification
+J18 external,Emergency brake,TE HSC1001R0F 5-1625999-6,2,Two series 2 ohm 200 J qualification at 100 ms,Independent DC thermal interruption mandatory and loop inductance check
+J29 external,Residual discharge,330 ohm 25 W chassis resistor,1,9.1 W at 54.6 V,Confirm actual heat sinking terminal and duty

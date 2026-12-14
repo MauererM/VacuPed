@@ -1,0 +1,694 @@
+name,category,body,kg,CHF,x_mm,y_mm,z_mm,basis
+BushFL0,structure and services,Chassis,0.0007023,5,208.75,60.0,462.0,finished volume x density
+BushFL1,structure and services,Chassis,0.0007023,5,208.75,87.713,446.0,finished volume x density
+BushFL2,structure and services,Chassis,0.0007023,5,208.75,87.713,414.0,finished volume x density
+BushFL3,structure and services,Chassis,0.0007023,5,208.75,60.0,398.0,finished volume x density
+BushFL4,structure and services,Chassis,0.0007023,5,208.75,32.287,414.0,finished volume x density
+BushFL5,structure and services,Chassis,0.0007023,5,208.75,32.287,446.0,finished volume x density
+RingFL,structure and services,Chassis,0.0070281,5,212.25,60.127,430.0,finished volume x density
+EntryFL,structure and services,Chassis,0.0018277,5,212.0,11.0,448.0,finished volume x density
+PlugFL,structure and services,Chassis,0.0058822,5,177.0,11.0,448.0,finished volume x density
+BushFR0,structure and services,Chassis,0.0007023,5,208.75,-60.0,462.0,finished volume x density
+BushFR1,structure and services,Chassis,0.0007023,5,208.75,-32.287,446.0,finished volume x density
+BushFR2,structure and services,Chassis,0.0007023,5,208.75,-32.287,414.0,finished volume x density
+BushFR3,structure and services,Chassis,0.0007023,5,208.75,-60.0,398.0,finished volume x density
+BushFR4,structure and services,Chassis,0.0007023,5,208.75,-87.713,414.0,finished volume x density
+BushFR5,structure and services,Chassis,0.0007023,5,208.75,-87.713,446.0,finished volume x density
+RingFR,structure and services,Chassis,0.0070281,5,212.25,-60.127,430.0,finished volume x density
+EntryFR,structure and services,Chassis,0.0018277,5,212.0,-11.0,448.0,finished volume x density
+PlugFR,structure and services,Chassis,0.0058822,5,177.0,-11.0,448.0,finished volume x density
+BushRL0,structure and services,Chassis,0.0007023,5,-208.75,60.0,462.0,finished volume x density
+BushRL1,structure and services,Chassis,0.0007023,5,-208.75,87.713,446.0,finished volume x density
+BushRL2,structure and services,Chassis,0.0007023,5,-208.75,87.713,414.0,finished volume x density
+BushRL3,structure and services,Chassis,0.0007023,5,-208.75,60.0,398.0,finished volume x density
+BushRL4,structure and services,Chassis,0.0007023,5,-208.75,32.287,414.0,finished volume x density
+BushRL5,structure and services,Chassis,0.0007023,5,-208.75,32.287,446.0,finished volume x density
+RingRL,structure and services,Chassis,0.0070281,5,-212.25,60.127,430.0,finished volume x density
+EntryRL,structure and services,Chassis,0.0018277,5,-212.0,11.0,448.0,finished volume x density
+PlugRL,structure and services,Chassis,0.0058822,5,-177.0,11.0,448.0,finished volume x density
+BushRR0,structure and services,Chassis,0.0007023,5,-208.75,-60.0,462.0,finished volume x density
+BushRR1,structure and services,Chassis,0.0007023,5,-208.75,-32.287,446.0,finished volume x density
+BushRR2,structure and services,Chassis,0.0007023,5,-208.75,-32.287,414.0,finished volume x density
+BushRR3,structure and services,Chassis,0.0007023,5,-208.75,-60.0,398.0,finished volume x density
+BushRR4,structure and services,Chassis,0.0007023,5,-208.75,-87.713,414.0,finished volume x density
+BushRR5,structure and services,Chassis,0.0007023,5,-208.75,-87.713,446.0,finished volume x density
+RingRR,structure and services,Chassis,0.0070281,5,-212.25,-60.127,430.0,finished volume x density
+EntryRR,structure and services,Chassis,0.0018277,5,-212.0,-11.0,448.0,finished volume x density
+PlugRR,structure and services,Chassis,0.0058822,5,-177.0,-11.0,448.0,finished volume x density
+Tub,structure and services,Chassis,0.7193737,240,-0.0,-0.011,424.697,finished volume x density
+Deck,structure and services,Chassis,0.2184088,65,0.0,0.0,501.25,finished volume x density
+Battery,battery,Chassis,2.18,560,0.0,0.0,427.5,budget or vendor mass; uniform geometric inertia
+Vacuum,structure and services,Chassis,0.8,190,-0.0,-0.0,542.5,budget or vendor mass; uniform geometric inertia
+IntakeFront,structure and services,Chassis,0.0089098,5,60.0,81.0,533.0,finished volume x density
+IntakeRear,structure and services,Chassis,0.0089098,5,60.0,-81.0,533.0,finished volume x density
+LidarBase,structure and services,Chassis,0.0136729,5,-0.0,-0.0,584.5,finished volume x density
+STL27Base,structure and services,Chassis,0.0461,100,0.0,-0.0,592.782,budget or vendor mass; uniform geometric inertia
+STL27Window,structure and services,Chassis,0.0,5,-0.0,-0.0,608.4,budget or vendor mass; uniform geometric inertia
+STL27Cap,structure and services,Chassis,0.0,5,0.0,-0.0,618.8,budget or vendor mass; uniform geometric inertia
+FL_HFECover,structure and services,FLCarrier,0.0111991,5,265.133,36.276,369.958,finished volume x density
+FL_HFEIn,structure and services,FLCarrier,0.0008201,5,297.129,36.5,384.794,finished volume x density
+FL_HFEOut,structure and services,FLCarrier,0.0008201,5,282.872,36.5,339.476,finished volume x density
+FL_KFECover,structure and services,FLThigh,0.0105489,5,192.267,204.652,292.827,finished volume x density
+FL_KFEIn,structure and services,FLThigh,0.0008201,5,201.272,204.0,258.709,finished volume x density
+FL_Fork,structure and services,FLThigh,0.039368,45,100.721,150.937,222.535,finished volume x density
+FL_BoltFork,structure and services,FLThigh,0.0052235,2,97.64,188.03,225.443,finished volume x density
+FL_ClipKnee,structure and services,FLThigh,0.0007222,5,114.477,128.1,210.502,finished volume x density
+FL_BushKnee,structure and services,FLThigh,0.0191048,5,114.003,148.432,210.0,finished volume x density
+FL_WasherKnee,structure and services,FLThigh,0.0015334,5,114.003,135.5,210.0,finished volume x density
+FL_Spacer,structure and services,FLThigh,0.0025932,5,114.003,173.5,210.0,finished volume x density
+FL_Bumper,structure and services,FLThigh,0.0026063,5,123.331,188.499,193.214,finished volume x density
+FL_Skid,structure and services,FLThigh,0.0020154,5,215.69,138.5,262.446,finished volume x density
+FL_UpperInner,structure and services,FLCrank,0.0013496,5,241.873,121.0,252.495,finished volume x density
+FL_UpperOuter,structure and services,FLCrank,0.0003969,5,241.873,113.75,252.495,finished volume x density
+FL_LowerInner,structure and services,FLShank,0.0003969,5,163.629,126.75,169.586,finished volume x density
+FL_LowerOuter,structure and services,FLShank,0.0003175,5,163.629,120.2,169.586,finished volume x density
+FL_UpperBush,structure and services,FLRod,0.001302,5,241.873,117.0,252.495,finished volume x density
+FL_LowerBush,structure and services,FLRod,0.001302,5,163.629,123.5,169.586,finished volume x density
+FL_BushLug,structure and services,FLShank,0.0134322,5,163.629,133.828,169.586,finished volume x density
+FL_BoltHFE,structure and services,FLCarrier,0.0126166,2,265.0,99.678,370.0,finished volume x density
+FL_BoltKFE,structure and services,FLThigh,0.0139135,2,192.247,139.888,292.909,finished volume x density
+FL_BoltHAA,structure and services,Chassis,0.0126166,2,209.678,60.0,430.0,finished volume x density
+FL_BoltYoke,structure and services,Chassis,0.0168221,2,222.828,60.0,430.0,finished volume x density
+FL_BoltThigh,structure and services,FLThigh,0.0168221,2,265.0,112.828,370.0,finished volume x density
+FL_BoltArm,structure and services,FLCrank,0.0160487,2,192.247,126.73,292.909,finished volume x density
+FL_Sole,structure and services,FLFoot,0.0214783,5,265.0,155.0,1.537,finished volume x density
+FL_Knuckle,structure and services,FLShank,0.0338759,5,265.271,155.0,49.713,finished volume x density
+FL_DuctShank,structure and services,FLShank,0.1224331,52,177.57,151.525,145.814,finished volume x density
+FL_CupL,structure and services,FLFoot,0.0169368,5,265.0,193.608,45.845,finished volume x density
+FL_SealL,structure and services,FLFoot,0.0001767,5,265.0,181.4,50.0,finished volume x density
+FL_CupR,structure and services,FLFoot,0.0169368,5,265.0,116.392,45.845,finished volume x density
+FL_SealR,structure and services,FLFoot,0.0001767,5,265.0,128.6,50.0,finished volume x density
+FL_Plenum,structure and services,FLFoot,0.0321396,32,265.0,155.0,9.529,finished volume x density
+FL_HAA,drives,Chassis,0.53,500,187.358,59.967,429.977,budget or vendor mass; uniform geometric inertia
+FL_Yoke,structure and services,FLCarrier,0.0756166,85,240.997,84.872,391.142,finished volume x density
+FL_HFE,drives,FLCarrier,0.53,500,265.033,77.358,369.977,budget or vendor mass; uniform geometric inertia
+FL_Thigh,structure and services,FLThigh,0.2281786,125,196.91,149.056,298.378,finished volume x density
+FL_KFE,drives,FLThigh,0.53,500,192.287,160.642,292.903,budget or vendor mass; uniform geometric inertia
+FL_InputCrank,structure and services,FLCrank,0.0309334,5,206.442,125.301,280.852,finished volume x density
+FL_UpperPin,structure and services,FLCrank,0.0087791,5,241.873,116.419,252.495,finished volume x density
+FL_PushRod,structure and services,FLRod,0.0249875,24,201.603,119.507,209.824,finished volume x density
+FL_LowerPin,structure and services,FLShank,0.0096114,5,163.629,124.283,169.586,finished volume x density
+FL_KneeShaft,structure and services,FLThigh,0.0630638,5,114.003,161.61,210.0,finished volume x density
+FR_HFECover,structure and services,FRCarrier,0.0111991,5,265.133,-36.276,369.958,finished volume x density
+FR_HFEIn,structure and services,FRCarrier,0.0008201,5,297.129,-36.5,384.794,finished volume x density
+FR_HFEOut,structure and services,FRCarrier,0.0008201,5,282.872,-36.5,339.476,finished volume x density
+FR_KFECover,structure and services,FRThigh,0.0105489,5,192.267,-204.652,292.827,finished volume x density
+FR_KFEIn,structure and services,FRThigh,0.0008201,5,201.272,-204.0,258.709,finished volume x density
+FR_Fork,structure and services,FRThigh,0.039368,45,100.721,-150.937,222.535,finished volume x density
+FR_BoltFork,structure and services,FRThigh,0.0052235,2,97.64,-188.03,225.443,finished volume x density
+FR_ClipKnee,structure and services,FRThigh,0.0007222,5,114.477,-128.1,210.502,finished volume x density
+FR_BushKnee,structure and services,FRThigh,0.0191048,5,114.003,-148.432,210.0,finished volume x density
+FR_WasherKnee,structure and services,FRThigh,0.0015334,5,114.003,-135.5,210.0,finished volume x density
+FR_Spacer,structure and services,FRThigh,0.0025932,5,114.003,-173.5,210.0,finished volume x density
+FR_Bumper,structure and services,FRThigh,0.0026063,5,123.331,-188.499,193.214,finished volume x density
+FR_Skid,structure and services,FRThigh,0.0020154,5,215.69,-138.5,262.446,finished volume x density
+FR_UpperInner,structure and services,FRCrank,0.0013496,5,241.873,-121.0,252.495,finished volume x density
+FR_UpperOuter,structure and services,FRCrank,0.0003969,5,241.873,-113.75,252.495,finished volume x density
+FR_LowerInner,structure and services,FRShank,0.0003969,5,163.629,-126.75,169.586,finished volume x density
+FR_LowerOuter,structure and services,FRShank,0.0003175,5,163.629,-120.2,169.586,finished volume x density
+FR_UpperBush,structure and services,FRRod,0.001302,5,241.873,-117.0,252.495,finished volume x density
+FR_LowerBush,structure and services,FRRod,0.001302,5,163.629,-123.5,169.586,finished volume x density
+FR_BushLug,structure and services,FRShank,0.0134322,5,163.629,-133.828,169.586,finished volume x density
+FR_BoltHFE,structure and services,FRCarrier,0.0126166,2,265.0,-99.678,370.0,finished volume x density
+FR_BoltKFE,structure and services,FRThigh,0.0139135,2,192.247,-139.888,292.909,finished volume x density
+FR_BoltHAA,structure and services,Chassis,0.0126166,2,209.678,-60.0,430.0,finished volume x density
+FR_BoltYoke,structure and services,Chassis,0.0168221,2,222.828,-60.0,430.0,finished volume x density
+FR_BoltThigh,structure and services,FRThigh,0.0168221,2,265.0,-112.828,370.0,finished volume x density
+FR_BoltArm,structure and services,FRCrank,0.0160487,2,192.247,-126.73,292.909,finished volume x density
+FR_Sole,structure and services,FRFoot,0.0214783,5,265.0,-155.0,1.537,finished volume x density
+FR_Knuckle,structure and services,FRShank,0.0338759,5,265.271,-155.0,49.713,finished volume x density
+FR_DuctShank,structure and services,FRShank,0.1224331,52,177.57,-151.525,145.814,finished volume x density
+FR_CupL,structure and services,FRFoot,0.0169368,5,265.0,-193.608,45.845,finished volume x density
+FR_SealL,structure and services,FRFoot,0.0001767,5,265.0,-181.4,50.0,finished volume x density
+FR_CupR,structure and services,FRFoot,0.0169368,5,265.0,-116.392,45.845,finished volume x density
+FR_SealR,structure and services,FRFoot,0.0001767,5,265.0,-128.6,50.0,finished volume x density
+FR_Plenum,structure and services,FRFoot,0.0321396,32,265.0,-155.0,9.529,finished volume x density
+FR_HAA,drives,Chassis,0.53,500,187.358,-59.967,430.023,budget or vendor mass; uniform geometric inertia
+FR_Yoke,structure and services,FRCarrier,0.0756166,85,240.997,-84.872,391.142,finished volume x density
+FR_HFE,drives,FRCarrier,0.53,500,265.033,-77.358,370.023,budget or vendor mass; uniform geometric inertia
+FR_Thigh,structure and services,FRThigh,0.2281847,125,196.911,-149.056,298.379,finished volume x density
+FR_KFE,drives,FRThigh,0.53,500,192.255,-160.642,292.869,budget or vendor mass; uniform geometric inertia
+FR_InputCrank,structure and services,FRCrank,0.0309334,5,206.442,-125.301,280.852,finished volume x density
+FR_UpperPin,structure and services,FRCrank,0.0087791,5,241.873,-116.419,252.495,finished volume x density
+FR_PushRod,structure and services,FRRod,0.0249875,24,201.603,-119.507,209.824,finished volume x density
+FR_LowerPin,structure and services,FRShank,0.0096114,5,163.629,-124.283,169.586,finished volume x density
+FR_KneeShaft,structure and services,FRThigh,0.0630638,5,114.003,-161.61,210.0,finished volume x density
+RL_HFECover,structure and services,RLCarrier,0.0111991,5,-265.133,36.276,369.958,finished volume x density
+RL_HFEIn,structure and services,RLCarrier,0.0008201,5,-297.129,36.5,384.794,finished volume x density
+RL_HFEOut,structure and services,RLCarrier,0.0008201,5,-282.872,36.5,339.476,finished volume x density
+RL_KFECover,structure and services,RLThigh,0.0105489,5,-192.668,204.652,292.451,finished volume x density
+RL_KFEIn,structure and services,RLThigh,0.0008201,5,-201.851,204.0,258.38,finished volume x density
+RL_Fork,structure and services,RLThigh,0.039368,45,-101.489,150.937,221.684,finished volume x density
+RL_BoltFork,structure and services,RLThigh,0.0052235,2,-98.392,188.03,224.576,finished volume x density
+RL_ClipKnee,structure and services,RLThigh,0.0007222,5,-115.307,128.1,209.723,finished volume x density
+RL_BushKnee,structure and services,RLThigh,0.0191048,5,-114.836,148.432,209.218,finished volume x density
+RL_WasherKnee,structure and services,RLThigh,0.0015334,5,-114.836,135.5,209.218,finished volume x density
+RL_Spacer,structure and services,RLThigh,0.0025932,5,-114.836,173.5,209.218,finished volume x density
+RL_Bumper,structure and services,RLThigh,0.0026063,5,-124.251,188.499,192.481,finished volume x density
+RL_Skid,structure and services,RLThigh,0.0020154,5,-216.249,138.5,262.192,finished volume x density
+RL_UpperInner,structure and services,RLCrank,0.0013496,5,-238.866,121.0,248.261,finished volume x density
+RL_UpperOuter,structure and services,RLCrank,0.0003969,5,-238.866,113.75,248.261,finished volume x density
+RL_LowerInner,structure and services,RLShank,0.0003969,5,-161.054,126.75,164.947,finished volume x density
+RL_LowerOuter,structure and services,RLShank,0.0003175,5,-161.054,120.2,164.947,finished volume x density
+RL_UpperBush,structure and services,RLRod,0.001302,5,-238.866,117.0,248.261,finished volume x density
+RL_LowerBush,structure and services,RLRod,0.001302,5,-161.054,123.5,164.947,finished volume x density
+RL_BushLug,structure and services,RLShank,0.0134322,5,-161.054,133.828,164.947,finished volume x density
+RL_BoltHFE,structure and services,RLCarrier,0.0126166,2,-265.0,99.678,370.0,finished volume x density
+RL_BoltKFE,structure and services,RLThigh,0.0139135,2,-192.648,139.888,292.532,finished volume x density
+RL_BoltHAA,structure and services,Chassis,0.0126166,2,-209.678,60.0,430.0,finished volume x density
+RL_BoltYoke,structure and services,Chassis,0.0168221,2,-222.828,60.0,430.0,finished volume x density
+RL_BoltThigh,structure and services,RLThigh,0.0168221,2,-265.0,112.828,370.0,finished volume x density
+RL_BoltArm,structure and services,RLCrank,0.0160487,2,-192.648,126.73,292.532,finished volume x density
+RL_Heel,structure and services,RLShank,0.0058681,5,-168.368,155.007,98.249,finished volume x density
+RL_RearBeam,structure and services,RLShank,0.1529202,36,-170.418,152.362,143.272,finished volume x density
+RL_Ball,structure and services,RLShank,0.0541662,5,-264.245,155.0,22.941,finished volume x density
+RL_HAA,drives,Chassis,0.53,500,-187.358,59.967,430.023,budget or vendor mass; uniform geometric inertia
+RL_Yoke,structure and services,RLCarrier,0.0756166,85,-240.997,84.872,391.142,finished volume x density
+RL_HFE,drives,RLCarrier,0.53,500,-265.033,77.358,370.023,budget or vendor mass; uniform geometric inertia
+RL_Thigh,structure and services,RLThigh,0.2281847,125,-197.284,149.056,298.026,finished volume x density
+RL_KFE,drives,RLThigh,0.53,500,-192.657,160.642,292.493,budget or vendor mass; uniform geometric inertia
+RL_InputCrank,structure and services,RLCrank,0.0309334,5,-205.829,125.301,279.374,finished volume x density
+RL_UpperPin,structure and services,RLCrank,0.0087791,5,-238.866,116.419,248.261,finished volume x density
+RL_PushRod,structure and services,RLRod,0.0249875,24,-198.818,119.507,205.382,finished volume x density
+RL_LowerPin,structure and services,RLShank,0.0096114,5,-161.054,124.283,164.947,finished volume x density
+RL_KneeShaft,structure and services,RLThigh,0.0630638,5,-114.836,161.61,209.218,finished volume x density
+RR_HFECover,structure and services,RRCarrier,0.0111991,5,-265.133,-36.276,369.958,finished volume x density
+RR_HFEIn,structure and services,RRCarrier,0.0008201,5,-297.129,-36.5,384.794,finished volume x density
+RR_HFEOut,structure and services,RRCarrier,0.0008201,5,-282.872,-36.5,339.476,finished volume x density
+RR_KFECover,structure and services,RRThigh,0.0105489,5,-192.668,-204.652,292.451,finished volume x density
+RR_KFEIn,structure and services,RRThigh,0.0008201,5,-201.851,-204.0,258.38,finished volume x density
+RR_Fork,structure and services,RRThigh,0.039368,45,-101.489,-150.937,221.684,finished volume x density
+RR_BoltFork,structure and services,RRThigh,0.0052235,2,-98.392,-188.03,224.576,finished volume x density
+RR_ClipKnee,structure and services,RRThigh,0.0007222,5,-115.307,-128.1,209.723,finished volume x density
+RR_BushKnee,structure and services,RRThigh,0.0191048,5,-114.836,-148.432,209.218,finished volume x density
+RR_WasherKnee,structure and services,RRThigh,0.0015334,5,-114.836,-135.5,209.218,finished volume x density
+RR_Spacer,structure and services,RRThigh,0.0025932,5,-114.836,-173.5,209.218,finished volume x density
+RR_Bumper,structure and services,RRThigh,0.0026063,5,-124.251,-188.499,192.481,finished volume x density
+RR_Skid,structure and services,RRThigh,0.0020154,5,-216.249,-138.5,262.192,finished volume x density
+RR_UpperInner,structure and services,RRCrank,0.0013496,5,-238.866,-121.0,248.261,finished volume x density
+RR_UpperOuter,structure and services,RRCrank,0.0003969,5,-238.866,-113.75,248.261,finished volume x density
+RR_LowerInner,structure and services,RRShank,0.0003969,5,-161.054,-126.75,164.947,finished volume x density
+RR_LowerOuter,structure and services,RRShank,0.0003175,5,-161.054,-120.2,164.947,finished volume x density
+RR_UpperBush,structure and services,RRRod,0.001302,5,-238.866,-117.0,248.261,finished volume x density
+RR_LowerBush,structure and services,RRRod,0.001302,5,-161.054,-123.5,164.947,finished volume x density
+RR_BushLug,structure and services,RRShank,0.0134322,5,-161.054,-133.828,164.947,finished volume x density
+RR_BoltHFE,structure and services,RRCarrier,0.0126166,2,-265.0,-99.678,370.0,finished volume x density
+RR_BoltKFE,structure and services,RRThigh,0.0139135,2,-192.648,-139.888,292.532,finished volume x density
+RR_BoltHAA,structure and services,Chassis,0.0126166,2,-209.678,-60.0,430.0,finished volume x density
+RR_BoltYoke,structure and services,Chassis,0.0168221,2,-222.828,-60.0,430.0,finished volume x density
+RR_BoltThigh,structure and services,RRThigh,0.0168221,2,-265.0,-112.828,370.0,finished volume x density
+RR_BoltArm,structure and services,RRCrank,0.0160487,2,-192.648,-126.73,292.532,finished volume x density
+RR_Heel,structure and services,RRShank,0.0058681,5,-168.368,-155.007,98.249,finished volume x density
+RR_RearBeam,structure and services,RRShank,0.1529202,36,-170.418,-152.362,143.272,finished volume x density
+RR_Ball,structure and services,RRShank,0.0541662,5,-264.245,-155.0,22.941,finished volume x density
+RR_HAA,drives,Chassis,0.53,500,-187.358,-59.967,429.977,budget or vendor mass; uniform geometric inertia
+RR_Yoke,structure and services,RRCarrier,0.0756166,85,-240.997,-84.872,391.142,finished volume x density
+RR_HFE,drives,RRCarrier,0.53,500,-265.033,-77.358,369.977,budget or vendor mass; uniform geometric inertia
+RR_Thigh,structure and services,RRThigh,0.2281786,125,-197.283,-149.056,298.025,finished volume x density
+RR_KFE,drives,RRThigh,0.53,500,-192.688,-160.642,292.527,budget or vendor mass; uniform geometric inertia
+RR_InputCrank,structure and services,RRCrank,0.0309334,5,-205.829,-125.301,279.374,finished volume x density
+RR_UpperPin,structure and services,RRCrank,0.0087791,5,-238.866,-116.419,248.261,finished volume x density
+RR_PushRod,structure and services,RRRod,0.0249875,24,-198.818,-119.507,205.382,finished volume x density
+RR_LowerPin,structure and services,RRShank,0.0096114,5,-161.054,-124.283,164.947,finished volume x density
+RR_KneeShaft,structure and services,RRThigh,0.0630638,5,-114.836,-161.61,209.218,finished volume x density
+CameraFront,structure and services,Chassis,0.065,450,239.0,0.0,533.0,installed mass allowance; envelope inertia
+FrontLens,structure and services,Chassis,0.1,350,260.197,-0.0,499.078,Fujinon lens mass; cylindrical outline
+FrontMountCable,structure and services,Chassis,0.045,50,228.0,21.5,532.0,installed mass allowance; envelope inertia
+CameraRear,structure and services,Chassis,0.075,100,-241.0,-0.0,513.0,installed mass allowance; envelope inertia
+LEDAllowance,structure and services,Chassis,0.015,15,230.0,0.0,533.0,analytical allowance; assumed location
+FL_OuterCheek,structure and services,FLThigh,0.0485114,38,208.201,188.939,309.814,volume
+FL_RearSleeves,structure and services,FLThigh,0.0024622,5,192.247,195.2,292.909,volume
+FL_RearBolts,structure and services,FLThigh,0.0139135,2,192.247,192.312,292.909,volume
+FL_BridgeBolts,structure and services,FLThigh,0.0063781,2,233.085,184.052,336.182,volume
+FR_OuterCheek,structure and services,FRThigh,0.0485114,38,208.201,-188.939,309.814,volume
+FR_RearSleeves,structure and services,FRThigh,0.0024622,5,192.247,-195.2,292.909,volume
+FR_RearBolts,structure and services,FRThigh,0.0139135,2,192.247,-192.312,292.909,volume
+FR_BridgeBolts,structure and services,FRThigh,0.0063781,2,233.085,-184.052,336.182,volume
+RL_OuterCheek,structure and services,RLThigh,0.0485114,38,-208.514,188.939,309.52,volume
+RL_RearSleeves,structure and services,RLThigh,0.0024622,5,-192.648,195.2,292.532,volume
+RL_RearBolts,structure and services,RLThigh,0.0139135,2,-192.648,192.312,292.532,volume
+RL_BridgeBolts,structure and services,RLThigh,0.0063781,2,-233.261,184.052,336.017,volume
+RR_OuterCheek,structure and services,RRThigh,0.0485114,38,-208.514,-188.939,309.52,volume
+RR_RearSleeves,structure and services,RRThigh,0.0024622,5,-192.648,-195.2,292.532,volume
+RR_RearBolts,structure and services,RRThigh,0.0139135,2,-192.648,-192.312,292.532,volume
+RR_BridgeBolts,structure and services,RRThigh,0.0063781,2,-233.261,-184.052,336.017,volume
+Bed0,structure and services,Chassis,0.0093082,5,-92.0,0.0,388.8,volume
+End0,structure and services,Chassis,0.0048318,5,-152.0,0.0,399.1,volume
+Guide0,structure and services,Chassis,0.0034906,5,-0.0,-33.5,392.1,volume
+Retainer0,structure and services,Chassis,0.0019513,5,-92.0,0.0,466.0,volume
+Bed2,structure and services,Chassis,0.0093082,5,92.0,0.0,388.8,volume
+End2,structure and services,Chassis,0.0048318,5,152.0,0.0,399.1,volume
+Guide2,structure and services,Chassis,0.0034906,5,-0.0,33.5,392.1,volume
+Retainer2,structure and services,Chassis,0.0019513,5,92.0,0.0,466.0,volume
+FL_Feed0,structure and services,Chassis,0.0076845,5,266.046,16.574,457.14,route volume; allocated from shared reserve
+FL_Feed1,structure and services,FLCarrier,0.0061976,5,319.872,29.987,418.553,route volume; allocated from shared reserve
+FL_Jumper0,structure and services,FLCarrier,0.0111553,5,323.401,71.855,300.77,route volume; allocated from shared reserve
+FL_Jumper1,structure and services,FLThigh,0.0123773,5,262.142,173.373,244.441,route volume; allocated from shared reserve
+FL_Hose0,structure and services,FLShank,0.0166124,5,91.82,146.014,216.79,route volume; allocated from shared reserve
+FL_Hose1,structure and services,Chassis,0.0292989,5,93.102,185.414,444.663,route volume; allocated from shared reserve
+FR_Feed0,structure and services,Chassis,0.0076845,5,266.046,-16.574,457.14,route volume; allocated from shared reserve
+FR_Feed1,structure and services,FRCarrier,0.0061976,5,319.872,-29.987,418.553,route volume; allocated from shared reserve
+FR_Jumper0,structure and services,FRCarrier,0.0111553,5,323.401,-71.855,300.77,route volume; allocated from shared reserve
+FR_Jumper1,structure and services,FRThigh,0.0123773,5,262.142,-173.373,244.441,route volume; allocated from shared reserve
+FR_Hose0,structure and services,FRShank,0.0166124,5,91.82,-146.014,216.79,route volume; allocated from shared reserve
+FR_Hose1,structure and services,Chassis,0.0292989,5,93.102,-185.414,444.663,route volume; allocated from shared reserve
+RL_Feed0,structure and services,Chassis,0.0076845,5,-266.046,16.574,457.14,route volume; allocated from shared reserve
+RL_Feed1,structure and services,RLCarrier,0.0061976,5,-319.872,29.987,418.553,route volume; allocated from shared reserve
+RL_Jumper0,structure and services,RLCarrier,0.0111557,5,-323.497,71.838,300.756,route volume; allocated from shared reserve
+RL_Jumper1,structure and services,RLThigh,0.0123587,5,-262.672,173.384,244.256,route volume; allocated from shared reserve
+RR_Feed0,structure and services,Chassis,0.0076845,5,-266.046,-16.574,457.14,route volume; allocated from shared reserve
+RR_Feed1,structure and services,RRCarrier,0.0061976,5,-319.872,-29.987,418.553,route volume; allocated from shared reserve
+RR_Jumper0,structure and services,RRCarrier,0.0111557,5,-323.497,-71.838,300.756,route volume; allocated from shared reserve
+RR_Jumper1,structure and services,RRThigh,0.0123587,5,-262.672,-173.384,244.256,route volume; allocated from shared reserve
+RemainingReserve,structure and services,Chassis,0.2085554,135,0.0,0.0,430.0,budget
+E1G substrate and copper,E1G,Chassis,0.1740229,470,0.0,0.0,472.8,budget envelope
+Finish and solder,E1G,Chassis,0.014,0,0,0,473,budget envelope
+External precharge and brake resistors,unplaced,Chassis,0.33,65,0,0,445,budget envelope
+Discharge resistor and thermal hardware,unplaced,Chassis,0.085,35,0,0,445,budget envelope
+Fan,unplaced,Chassis,0.035,20,0,0,475,budget envelope
+Pi Ethernet adapter and USB cable,unplaced,Chassis,0.032,0,0,0,470,budget envelope
+PCB_J1,E1G,Chassis,0.005,3,62.0,-77.4,478.6,budget envelope
+PCB_J2,E1G,Chassis,0.0018,2.5,112.0,-74.0,478.6,budget envelope
+PCB_J25,E1G,Chassis,0.0018,2.5,93.5,-83.0,475.9,budget envelope
+PCB_F1,E1G,Chassis,0.0012,3,80.0,-83.0,476.35,budget envelope
+PCB_D1,E1G,Chassis,0.0021,3,104.0,-83.0,482.6,budget envelope
+PCB_R1,E1G,Chassis,0.0007,6,55.0,-60.0,474.6,budget envelope
+PCB_D2,E1G,Chassis,0.0002,1,41.0,-61.0,474.95,budget envelope
+PCB_J3,E1G,Chassis,0.0025,2,109.6,16.0,477.1,budget envelope
+PCB_F2,E1G,Chassis,0.0016,3,98.5,26.0,477.1,budget envelope
+PCB_J4,E1G,Chassis,0.0025,2,109.6,-4.0,477.1,budget envelope
+PCB_F3,E1G,Chassis,0.0016,3,98.5,6.0,477.1,budget envelope
+PCB_J5,E1G,Chassis,0.0025,2,109.6,-24.0,477.1,budget envelope
+PCB_F4,E1G,Chassis,0.0016,3,98.5,-14.0,477.1,budget envelope
+PCB_J6,E1G,Chassis,0.0025,2,109.6,-44.0,477.1,budget envelope
+PCB_F5,E1G,Chassis,0.0016,3,98.5,-34.0,477.1,budget envelope
+PCB_F6,E1G,Chassis,0.0016,3,39.0,38.0,477.1,budget envelope
+PCB_F7,E1G,Chassis,0.0016,3,39.0,51.0,477.1,budget envelope
+PCB_F8,E1G,Chassis,0.0016,3,22.0,70.0,477.1,budget envelope
+PCB_D3,E1G,Chassis,0.0021,3,68.0,-60.0,482.6,budget envelope
+PCB_C1,E1G,Chassis,0.003,3,-58.0,-8.5,478.85,budget envelope
+PCB_C2,E1G,Chassis,0.003,3,-30.0,-3.5,478.85,budget envelope
+PCB_C3,E1G,Chassis,0.003,3,-13.5,31.5,478.85,budget envelope
+PCB_TP1,E1G,Chassis,0.0,0,57.0,-66.0,473.65,budget envelope
+PCB_TP2,E1G,Chassis,0.0,0,59.5,-66.0,473.65,budget envelope
+PCB_TP3,E1G,Chassis,0.0,0,54.5,-66.0,473.65,budget envelope
+PCB_U1,E1G,Chassis,0.0001,3,41.0,5.0,474.5,budget envelope
+PCB_R2,E1G,Chassis,1.5e-05,0.06,45.75,5.0,473.825,budget envelope
+PCB_C4,E1G,Chassis,2.5e-05,0.12,36.25,5.0,474.0,budget envelope
+PCB_C5,E1G,Chassis,2.5e-05,0.12,45.0,0.4,474.6,budget envelope
+PCB_C6,E1G,Chassis,2.5e-05,0.12,47.5,5.0,474.0,budget envelope
+PCB_R3,E1G,Chassis,1.5e-05,0.06,35.5,2.0,473.825,budget envelope
+PCB_R4,E1G,Chassis,1.5e-05,0.06,39.0,1.0,473.825,budget envelope
+PCB_Q1,E1G,Chassis,0.0018,6,56.0,16.0,474.8,budget envelope
+PCB_R5,E1G,Chassis,1.5e-05,0.06,65.0,20.25,473.825,budget envelope
+PCB_Q2,E1G,Chassis,0.0018,6,74.0,16.0,474.8,budget envelope
+PCB_R6,E1G,Chassis,1.5e-05,0.06,65.0,11.75,473.825,budget envelope
+PCB_Q3,E1G,Chassis,0.0018,6,56.0,3.0,474.8,budget envelope
+PCB_R7,E1G,Chassis,1.5e-05,0.06,65.0,7.25,473.825,budget envelope
+PCB_Q4,E1G,Chassis,0.0018,6,74.0,3.0,474.8,budget envelope
+PCB_R8,E1G,Chassis,1.5e-05,0.06,65.0,-1.25,473.825,budget envelope
+PCB_Q5,E1G,Chassis,0.0018,6,56.0,-10.0,474.8,budget envelope
+PCB_R9,E1G,Chassis,1.5e-05,0.06,65.0,-5.75,473.825,budget envelope
+PCB_Q6,E1G,Chassis,0.0018,6,74.0,-10.0,474.8,budget envelope
+PCB_R10,E1G,Chassis,1.5e-05,0.06,65.0,-14.25,473.825,budget envelope
+PCB_R11,E1G,Chassis,0.0007,6,55.0,-24.0,474.6,budget envelope
+PCB_U2,E1G,Chassis,0.0001,3,47.0,-36.0,474.5,budget envelope
+PCB_R12,E1G,Chassis,1.5e-05,0.06,51.75,-36.0,473.825,budget envelope
+PCB_C7,E1G,Chassis,2.5e-05,0.12,42.25,-36.0,474.0,budget envelope
+PCB_C8,E1G,Chassis,2.5e-05,0.12,56.0,-36.0,474.6,budget envelope
+PCB_C9,E1G,Chassis,2.5e-05,0.12,53.5,-36.0,474.0,budget envelope
+PCB_R13,E1G,Chassis,1.5e-05,0.06,44.0,-40.0,473.825,budget envelope
+PCB_R14,E1G,Chassis,1.5e-05,0.06,47.0,-40.0,473.825,budget envelope
+PCB_Q7,E1G,Chassis,0.0018,6,71.0,-40.0,474.8,budget envelope
+PCB_Q8,E1G,Chassis,0.0018,6,87.0,-43.0,474.8,budget envelope
+PCB_R15,E1G,Chassis,1.5e-05,0.06,70.0,-31.0,473.825,budget envelope
+PCB_R16,E1G,Chassis,1.5e-05,0.06,70.0,-32.5,473.825,budget envelope
+PCB_J19,E1G,Chassis,0.008,4,109.75,-62.0,482.6,budget envelope
+PCB_TP4,E1G,Chassis,0.0,0,80.0,-17.0,473.65,budget envelope
+PCB_TP5,E1G,Chassis,0.0,0,77.5,-17.0,473.65,budget envelope
+PCB_J18,E1G,Chassis,0.008,4,109.0,36.0,482.6,budget envelope
+PCB_Q9,E1G,Chassis,0.0018,6,106.0,49.0,474.8,budget envelope
+PCB_U3,E1G,Chassis,0.004,22,86.0,53.5,482.35,budget envelope
+PCB_C10,E1G,Chassis,2.5e-05,0.12,86.0,30.5,474.0,budget envelope
+PCB_C11,E1G,Chassis,2.5e-05,0.12,75.0,43.5,474.6,budget envelope
+PCB_U4,E1G,Chassis,4e-05,1.5,94.5,50.5,474.2,budget envelope
+PCB_U5,E1G,Chassis,4e-05,1.5,77.5,56.5,474.2,budget envelope
+PCB_R17,E1G,Chassis,1.5e-05,0.06,92.0,30.0,473.825,budget envelope
+PCB_R18,E1G,Chassis,1.5e-05,0.06,95.0,53.5,473.9,budget envelope
+PCB_R19,E1G,Chassis,1.5e-05,0.06,71.0,44.5,473.825,budget envelope
+PCB_R20,E1G,Chassis,1.5e-05,0.06,80.0,30.0,473.825,budget envelope
+PCB_R21,E1G,Chassis,1.5e-05,0.06,98.5,30.5,473.825,budget envelope
+PCB_U6,E1G,Chassis,0.0001,3,96.0,57.5,474.5,budget envelope
+PCB_C12,E1G,Chassis,2.5e-05,0.12,99.5,62.0,474.6,budget envelope
+PCB_R22,E1G,Chassis,1.5e-05,0.06,71.0,43.0,473.825,budget envelope
+PCB_Q10,E1G,Chassis,0.0018,6,93.5,-25.5,474.8,budget envelope
+PCB_R24,E1G,Chassis,1.5e-05,0.06,105.0,-52.5,473.95,budget envelope
+PCB_Q11,E1G,Chassis,4e-05,0.5,96.0,-47.0,474.2,budget envelope
+PCB_J10,E1G,Chassis,0.0018,2.5,103.0,79.0,478.6,budget envelope
+PCB_J11,E1G,Chassis,0.0018,2.5,44.0,82.0,475.9,budget envelope
+PCB_J12,E1G,Chassis,0.0018,2.5,36.0,82.0,475.9,budget envelope
+PCB_F11,E1G,Chassis,0.0016,3,72.0,78.0,477.1,budget envelope
+PCB_U7,E1G,Chassis,0.0001,3,36.5,61.0,474.5,budget envelope
+PCB_R25,E1G,Chassis,1.5e-05,0.06,41.1,61.0,473.825,budget envelope
+PCB_C13,E1G,Chassis,2.5e-05,0.12,31.75,61.0,474.0,budget envelope
+PCB_C14,E1G,Chassis,2.5e-05,0.12,46.0,73.15,474.6,budget envelope
+PCB_C15,E1G,Chassis,2.5e-05,0.12,42.7,61.0,474.0,budget envelope
+PCB_R26,E1G,Chassis,1.5e-05,0.06,35.0,77.0,473.825,budget envelope
+PCB_R27,E1G,Chassis,1.5e-05,0.06,38.0,77.0,473.825,budget envelope
+PCB_Q12,E1G,Chassis,0.0018,6,69.0,65.0,474.8,budget envelope
+PCB_Q13,E1G,Chassis,0.0018,6,85.0,65.0,474.8,budget envelope
+PCB_R28,E1G,Chassis,1.5e-05,0.06,64.0,57.0,473.825,budget envelope
+PCB_R29,E1G,Chassis,1.5e-05,0.06,94.0,64.5,473.825,budget envelope
+PCB_R30,E1G,Chassis,1.5e-05,0.06,68.0,57.0,473.9,budget envelope
+PCB_R31,E1G,Chassis,1.5e-05,0.06,64.0,55.5,473.825,budget envelope
+PCB_U8,E1G,Chassis,8e-05,4,17.0,62.0,473.975,budget envelope
+PCB_R32,E1G,Chassis,1.5e-05,0.06,29.0,77.0,473.825,budget envelope
+PCB_R33,E1G,Chassis,1.5e-05,0.06,29.0,78.5,473.825,budget envelope
+PCB_C16,E1G,Chassis,2.5e-05,0.12,14.0,61.2,474.6,budget envelope
+PCB_C17,E1G,Chassis,2.5e-05,0.12,19.125,61.0,474.0,budget envelope
+PCB_C18,E1G,Chassis,2.5e-05,0.12,20.65,62.1,474.0,budget envelope
+PCB_L1,E1G,Chassis,0.0006,1,24.5,61.0,475.25,budget envelope
+PCB_C19,E1G,Chassis,2.5e-05,0.12,29.2,61.0,474.6,budget envelope
+PCB_R34,E1G,Chassis,1.5e-05,0.06,-8.5,67.5,473.95,budget envelope
+PCB_D5,E1G,Chassis,0.001,1,12.0,79.5,476.6,budget envelope
+PCB_Q14,E1G,Chassis,4e-05,0.5,52.5,69.0,474.2,budget envelope
+PCB_R35,E1G,Chassis,1.5e-05,0.06,26.0,78.5,473.825,budget envelope
+PCB_J9,E1G,Chassis,0.0018,2.5,-14.0,82.0,475.9,budget envelope
+PCB_R36,E1G,Chassis,1.5e-05,0.06,-18.5,57.0,473.825,budget envelope
+PCB_R37,E1G,Chassis,1.5e-05,0.06,-18.5,55.5,473.825,budget envelope
+PCB_R38,E1G,Chassis,1.5e-05,0.06,-18.5,54.0,473.825,budget envelope
+PCB_U9,E1G,Chassis,0.07,165,-82.0,9.0,479.1,budget envelope
+PCB_U10,E1G,Chassis,0.037,110,-32.0,14.0,479.1,budget envelope
+PCB_U11,E1G,Chassis,0.004,22,81.0,-55.5,482.35,budget envelope
+PCB_C20,E1G,Chassis,2.5e-05,0.12,97.5,-68.0,474.6,budget envelope
+PCB_C21,E1G,Chassis,2.5e-05,0.12,77.0,-49.0,474.6,budget envelope
+PCB_U12,E1G,Chassis,4e-05,1.5,51.0,-78.0,474.2,budget envelope
+PCB_C22,E1G,Chassis,2.5e-05,0.12,72.5,-70.5,474.0,budget envelope
+PCB_C23,E1G,Chassis,2.5e-05,0.12,72.5,-72.0,474.0,budget envelope
+PCB_Q15,E1G,Chassis,4e-05,0.5,-11.5,21.0,474.2,budget envelope
+PCB_R39,E1G,Chassis,1.5e-05,0.06,-12.0,18.0,473.825,budget envelope
+PCB_Q16,E1G,Chassis,4e-05,0.5,-57.5,23.0,474.2,budget envelope
+PCB_R40,E1G,Chassis,1.5e-05,0.06,-57.0,26.0,473.825,budget envelope
+PCB_C24,E1G,Chassis,0.003,3,-99.0,-8.5,478.85,budget envelope
+PCB_C25,E1G,Chassis,2.5e-05,0.12,-53.0,23.0,474.6,budget envelope
+PCB_U13,E1G,Chassis,0.0009,14,-40.0,-9.0,475.6,budget envelope
+PCB_R41,E1G,Chassis,1.5e-05,0.06,-44.5,-11.0,473.825,budget envelope
+PCB_R42,E1G,Chassis,1.5e-05,0.06,-44.5,-7.0,473.825,budget envelope
+PCB_C26,E1G,Chassis,2.5e-05,0.12,-30.5,-10.0,474.0,budget envelope
+PCB_C27,E1G,Chassis,2.5e-05,0.12,-40.0,-4.0,474.6,budget envelope
+PCB_C28,E1G,Chassis,2.5e-05,0.12,-34.5,-10.5,474.6,budget envelope
+PCB_C29,E1G,Chassis,2.5e-05,0.12,-40.0,-0.5,474.6,budget envelope
+PCB_R43,E1G,Chassis,1.5e-05,0.06,-40.0,-20.5,473.825,budget envelope
+PCB_U14,E1G,Chassis,4e-05,1.5,-49.0,-13.0,474.2,budget envelope
+PCB_C30,E1G,Chassis,2.5e-05,0.12,-52.5,-20.0,474.0,budget envelope
+PCB_C31,E1G,Chassis,2.5e-05,0.12,-55.5,-17.0,474.0,budget envelope
+PCB_U15,E1G,Chassis,4e-05,1.5,-79.0,-18.0,474.2,budget envelope
+PCB_C32,E1G,Chassis,2.5e-05,0.12,-87.5,-18.0,474.0,budget envelope
+PCB_U16,E1G,Chassis,4e-05,1.5,-79.0,-22.0,474.2,budget envelope
+PCB_C33,E1G,Chassis,2.5e-05,0.12,-83.0,-13.0,474.0,budget envelope
+PCB_R44,E1G,Chassis,1.5e-05,0.06,-70.5,-17.5,473.825,budget envelope
+PCB_R45,E1G,Chassis,1.5e-05,0.06,-75.0,-12.0,473.825,budget envelope
+PCB_R46,E1G,Chassis,1.5e-05,0.06,-87.5,-19.5,473.825,budget envelope
+PCB_R47,E1G,Chassis,1.5e-05,0.06,-87.5,-16.5,473.825,budget envelope
+PCB_TP6,E1G,Chassis,0.0,0,-113.0,1.0,473.65,budget envelope
+PCB_TP7,E1G,Chassis,0.0,0,-51.5,26.0,473.65,budget envelope
+PCB_TP8,E1G,Chassis,0.0,0,-44.5,-9.0,473.65,budget envelope
+PCB_TP9,E1G,Chassis,0.0,0,-52.5,-17.5,473.65,budget envelope
+PCB_TP10,E1G,Chassis,0.0,0,73.0,-68.5,473.65,budget envelope
+PCB_J7,E1G,Chassis,0.0018,2.5,-14.0,75.0,475.9,budget envelope
+PCB_J8,E1G,Chassis,0.0018,2.5,-6.0,82.0,475.9,budget envelope
+PCB_R48,E1G,Chassis,1.5e-05,0.06,10.5,61.5,473.825,budget envelope
+PCB_C34,E1G,Chassis,2.5e-05,0.12,17.0,58.0,474.0,budget envelope
+PCB_R49,E1G,Chassis,1.5e-05,0.06,23.0,77.0,473.825,budget envelope
+PCB_R50,E1G,Chassis,1.5e-05,0.06,23.0,78.5,473.825,budget envelope
+PCB_R51,E1G,Chassis,1.5e-05,0.06,9.0,63.0,473.825,budget envelope
+PCB_R52,E1G,Chassis,1.5e-05,0.06,32.0,86.5,473.825,budget envelope
+PCB_R53,E1G,Chassis,1.5e-05,0.06,35.0,86.5,473.825,budget envelope
+PCB_R54,E1G,Chassis,1.5e-05,0.06,56.0,67.5,473.825,budget envelope
+PCB_R55,E1G,Chassis,1.5e-05,0.06,56.0,69.5,473.825,budget envelope
+PCB_U17,E1G,Chassis,4e-05,1.5,-5.0,56.0,474.2,budget envelope
+PCB_C35,E1G,Chassis,2.5e-05,0.12,-0.5,53.0,474.0,budget envelope
+PCB_U18,E1G,Chassis,4e-05,1.5,1.0,56.0,474.2,budget envelope
+PCB_C36,E1G,Chassis,2.5e-05,0.12,3.5,59.0,474.0,budget envelope
+PCB_U19,E1G,Chassis,4e-05,1.5,7.0,56.0,474.2,budget envelope
+PCB_C37,E1G,Chassis,2.5e-05,0.12,7.0,59.0,474.0,budget envelope
+PCB_U20,E1G,Chassis,4e-05,1.5,13.0,56.0,474.2,budget envelope
+PCB_C38,E1G,Chassis,2.5e-05,0.12,15.5,53.0,474.0,budget envelope
+PCB_U21,E1G,Chassis,4e-05,1.5,-4.5,51.5,474.1,budget envelope
+PCB_C39,E1G,Chassis,2.5e-05,0.12,-2.0,45.0,474.0,budget envelope
+PCB_U22,E1G,Chassis,4e-05,1.5,1.0,48.5,474.2,budget envelope
+PCB_C40,E1G,Chassis,2.5e-05,0.12,3.0,45.5,474.0,budget envelope
+PCB_U23,E1G,Chassis,4e-05,1.5,7.0,48.5,474.2,budget envelope
+PCB_C41,E1G,Chassis,2.5e-05,0.12,15.0,51.5,474.0,budget envelope
+PCB_U24,E1G,Chassis,4e-05,1.5,13.0,48.5,474.2,budget envelope
+PCB_C42,E1G,Chassis,2.5e-05,0.12,15.5,45.5,474.0,budget envelope
+PCB_U25,E1G,Chassis,4e-05,1.5,-4.5,41.5,474.1,budget envelope
+PCB_R56,E1G,Chassis,1.5e-05,0.06,-5.0,44.0,473.825,budget envelope
+PCB_C43,E1G,Chassis,0.001,1,-1.5,36.0,479.6,budget envelope
+PCB_C44,E1G,Chassis,2.5e-05,0.12,-8.5,41.5,474.0,budget envelope
+PCB_U26,E1G,Chassis,4e-05,1.5,1.0,41.5,474.2,budget envelope
+PCB_C45,E1G,Chassis,2.5e-05,0.12,2.0,51.5,474.0,budget envelope
+PCB_U27,E1G,Chassis,4e-05,1.5,7.0,41.5,474.2,budget envelope
+PCB_C46,E1G,Chassis,2.5e-05,0.12,15.5,42.0,474.0,budget envelope
+PCB_U28,E1G,Chassis,4e-05,1.5,45.0,-27.5,474.2,budget envelope
+PCB_C47,E1G,Chassis,2.5e-05,0.12,49.0,-19.5,474.0,budget envelope
+PCB_U29,E1G,Chassis,4e-05,1.5,39.5,-23.5,474.2,budget envelope
+PCB_R57,E1G,Chassis,1.5e-05,0.06,41.0,-26.5,473.825,budget envelope
+PCB_R58,E1G,Chassis,1.5e-05,0.06,49.0,-18.0,473.825,budget envelope
+PCB_R59,E1G,Chassis,1.5e-05,0.06,41.0,-28.0,473.825,budget envelope
+PCB_C48,E1G,Chassis,2.5e-05,0.12,49.0,-28.5,474.0,budget envelope
+PCB_U30,E1G,Chassis,0.0006,12,-1.0,-7.0,474.35,budget envelope
+PCB_C49,E1G,Chassis,2.5e-05,0.12,-9.5,-6.0,474.0,budget envelope
+PCB_C50,E1G,Chassis,2.5e-05,0.12,-9.5,-7.5,474.0,budget envelope
+PCB_C51,E1G,Chassis,2.5e-05,0.12,-9.5,-4.5,474.0,budget envelope
+PCB_C52,E1G,Chassis,2.5e-05,0.12,-9.5,-9.0,474.0,budget envelope
+PCB_C53,E1G,Chassis,2.5e-05,0.12,-9.5,-3.0,474.0,budget envelope
+PCB_C54,E1G,Chassis,2.5e-05,0.12,-12.5,-6.0,474.0,budget envelope
+PCB_C55,E1G,Chassis,2.5e-05,0.12,-9.5,-10.5,474.0,budget envelope
+PCB_U31,E1G,Chassis,4e-05,1.5,3.0,24.0,474.2,budget envelope
+PCB_C56,E1G,Chassis,2.5e-05,0.12,7.0,23.0,474.0,budget envelope
+PCB_R60,E1G,Chassis,1.5e-05,0.06,-1.0,23.0,473.825,budget envelope
+PCB_J20,E1G,Chassis,0.0018,2.5,3.0,20.0,477.1,budget envelope
+PCB_U32,E1G,Chassis,0.0001,3,3.0,15.0,474.5,budget envelope
+PCB_C57,E1G,Chassis,2.5e-05,0.12,2.5,27.0,474.0,budget envelope
+PCB_R61,E1G,Chassis,1.5e-05,0.06,7.0,24.5,473.825,budget envelope
+PCB_U33,E1G,Chassis,3e-05,9,13.0,0.0,474.07,budget envelope
+PCB_C58,E1G,Chassis,2.5e-05,0.12,11.0,4.0,474.0,budget envelope
+PCB_C59,E1G,Chassis,2.5e-05,0.12,11.0,5.5,474.0,budget envelope
+PCB_C60,E1G,Chassis,2.5e-05,0.12,11.0,7.0,474.0,budget envelope
+PCB_R62,E1G,Chassis,1.5e-05,0.06,9.5,2.5,473.825,budget envelope
+PCB_U34,E1G,Chassis,2e-05,4,-110.0,74.0,474.05,budget envelope
+PCB_C61,E1G,Chassis,2.5e-05,0.12,-110.0,76.5,474.0,budget envelope
+PCB_TP11,E1G,Chassis,0.0,0,-110.0,71.5,473.65,budget envelope
+PCB_R63,E1G,Chassis,1.5e-05,0.06,-9.5,-1.5,473.825,budget envelope
+PCB_R64,E1G,Chassis,1.5e-05,0.06,-12.5,-7.5,473.825,budget envelope
+PCB_U35,E1G,Chassis,8e-05,7,41.0,-52.0,474.15,budget envelope
+PCB_C62,E1G,Chassis,2.5e-05,0.12,36.0,-50.0,474.0,budget envelope
+PCB_R65,E1G,Chassis,1.5e-05,0.06,36.0,-51.5,473.825,budget envelope
+PCB_U36,E1G,Chassis,8e-05,7,45.0,-23.5,474.15,budget envelope
+PCB_C63,E1G,Chassis,2.5e-05,0.12,49.0,-16.5,474.0,budget envelope
+PCB_R66,E1G,Chassis,1.5e-05,0.06,41.0,-29.5,473.825,budget envelope
+PCB_R67,E1G,Chassis,1.5e-05,0.06,-3.0,3.0,473.9,budget envelope
+PCB_R68,E1G,Chassis,1.5e-05,0.06,-3.0,1.0,473.825,budget envelope
+PCB_C64,E1G,Chassis,2.5e-05,0.12,1.0,3.0,474.0,budget envelope
+PCB_R69,E1G,Chassis,1.5e-05,0.06,-3.0,5.5,473.9,budget envelope
+PCB_R70,E1G,Chassis,1.5e-05,0.06,-7.0,3.0,473.825,budget envelope
+PCB_C65,E1G,Chassis,2.5e-05,0.12,-3.0,7.5,474.0,budget envelope
+PCB_R71,E1G,Chassis,1.5e-05,0.06,32.0,-23.0,473.9,budget envelope
+PCB_R72,E1G,Chassis,1.5e-05,0.06,25.0,-15.0,473.825,budget envelope
+PCB_C66,E1G,Chassis,2.5e-05,0.12,25.0,-16.5,474.0,budget envelope
+PCB_R73,E1G,Chassis,1.5e-05,0.06,-45.0,0.5,473.9,budget envelope
+PCB_R74,E1G,Chassis,1.5e-05,0.06,-49.0,1.0,473.825,budget envelope
+PCB_C67,E1G,Chassis,2.5e-05,0.12,-49.0,-0.5,474.0,budget envelope
+PCB_A1,E1G,Chassis,0.13,185,-63.0,56.0,485.6,budget envelope
+PCB_J13,E1G,Chassis,0.0018,2.5,-112.0,42.0,479.6,budget envelope
+PCB_J21,E1G,Chassis,0.0018,2.5,-112.0,63.0,475.9,budget envelope
+PCB_J17,E1G,Chassis,0.0018,2.5,-111.0,56.0,475.9,budget envelope
+PCB_J22,E1G,Chassis,0.0018,2.5,-110.0,-17.0,475.9,budget envelope
+PCB_J23,E1G,Chassis,0.0018,2.5,-42.0,-83.5,475.9,budget envelope
+PCB_J24,E1G,Chassis,0.0018,2.5,-90.5,-83.5,475.9,budget envelope
+PCB_TP12,E1G,Chassis,0.0,0,-48.0,-81.0,473.65,budget envelope
+PCB_TP13,E1G,Chassis,0.0,0,-36.0,-81.0,473.65,budget envelope
+PCB_U37,E1G,Chassis,4e-05,1.5,-110.0,-12.0,474.1,budget envelope
+PCB_C68,E1G,Chassis,2.5e-05,0.12,-115.5,-17.0,474.0,budget envelope
+PCB_C69,E1G,Chassis,2.5e-05,0.12,-115.5,-18.5,474.0,budget envelope
+PCB_U38,E1G,Chassis,4e-05,1.5,-110.0,-22.5,474.2,budget envelope
+PCB_C70,E1G,Chassis,2.5e-05,0.12,-115.5,-15.5,474.0,budget envelope
+PCB_C71,E1G,Chassis,2.5e-05,0.12,-110.0,-9.5,474.0,budget envelope
+PCB_U39,E1G,Chassis,4e-05,1.5,-103.5,-17.0,474.1,budget envelope
+PCB_C72,E1G,Chassis,2.5e-05,0.12,-104.5,-19.5,474.0,budget envelope
+PCB_C73,E1G,Chassis,2.5e-05,0.12,-110.0,-25.5,474.0,budget envelope
+PCB_J26,E1G,Chassis,0.245,1230,-54.0,-52.0,485.6,budget envelope
+PCB_TP14,E1G,Chassis,0.0,0,-71.0,-19.5,473.65,budget envelope
+PCB_C74,E1G,Chassis,2.5e-05,0.12,-83.5,-22.5,474.6,budget envelope
+PCB_C75,E1G,Chassis,2.5e-05,0.12,-69.5,-22.5,474.6,budget envelope
+PCB_C76,E1G,Chassis,2.5e-05,0.12,-74.5,-14.5,474.6,budget envelope
+PCB_R75,E1G,Chassis,1.5e-05,0.06,5.0,-51.5,473.825,budget envelope
+PCB_R76,E1G,Chassis,1.5e-05,0.06,5.0,-50.0,473.825,budget envelope
+PCB_R77,E1G,Chassis,1.5e-05,0.06,9.0,-54.0,473.825,budget envelope
+PCB_C77,E1G,Chassis,2.5e-05,0.12,-10.0,-68.25,474.0,budget envelope
+PCB_C78,E1G,Chassis,2.5e-05,0.12,-10.0,-66.625,474.0,budget envelope
+PCB_C79,E1G,Chassis,2.5e-05,0.12,-10.0,-65.0,474.0,budget envelope
+PCB_C80,E1G,Chassis,2.5e-05,0.12,-10.0,-63.375,474.0,budget envelope
+PCB_J27,E1G,Chassis,0.012,85,11.175,-67.0,477.6,budget envelope
+PCB_C81,E1G,Chassis,2.5e-05,0.12,5.0,-54.0,474.6,budget envelope
+PCB_C82,E1G,Chassis,2.5e-05,0.12,1.0,-54.0,474.0,budget envelope
+PCB_C83,E1G,Chassis,2.5e-05,0.12,-10.0,-37.375,474.0,budget envelope
+PCB_C84,E1G,Chassis,2.5e-05,0.12,-10.0,-35.75,474.0,budget envelope
+PCB_J28,E1G,Chassis,0.014,45,11.175,-36.0,477.6,budget envelope
+PCB_C85,E1G,Chassis,2.5e-05,0.12,7.0,-23.0,474.6,budget envelope
+PCB_C86,E1G,Chassis,2.5e-05,0.12,7.0,-20.5,474.0,budget envelope
+PCB_J14,E1G,Chassis,0.009,8,-106.0,-38.002,481.1,budget envelope
+PCB_C87,E1G,Chassis,2.5e-05,0.12,-100.0,-51.5,474.0,budget envelope
+PCB_C88,E1G,Chassis,2.5e-05,0.12,-96.0,-48.0,474.0,budget envelope
+PCB_C89,E1G,Chassis,2.5e-05,0.12,-104.0,-48.0,474.0,budget envelope
+PCB_C90,E1G,Chassis,2.5e-05,0.12,-100.0,-53.0,474.0,budget envelope
+PCB_C91,E1G,Chassis,2.5e-05,0.12,-96.0,-49.5,474.0,budget envelope
+PCB_C92,E1G,Chassis,2.5e-05,0.12,-100.0,-49.0,474.6,budget envelope
+PCB_J15,E1G,Chassis,0.003,3,-109.0,-65.0,477.6,budget envelope
+PCB_C93,E1G,Chassis,2.5e-05,0.12,-98.0,-61.0,474.0,budget envelope
+PCB_C94,E1G,Chassis,2.5e-05,0.12,-98.0,-59.375,474.0,budget envelope
+PCB_U40,E1G,Chassis,4e-05,1.5,-98.0,-72.5,474.2,budget envelope
+PCB_C95,E1G,Chassis,0.003,3,-101.5,-80.0,478.85,budget envelope
+PCB_R78,E1G,Chassis,1.5e-05,0.06,-98.5,-67.5,473.825,budget envelope
+PCB_TP15,E1G,Chassis,0.0,0,-99.0,-69.5,473.65,budget envelope
+PCB_J16,E1G,Chassis,0.0018,2.5,-23.0,-84.0,475.1,budget envelope
+PCB_U41,E1G,Chassis,4e-05,1.5,-15.0,-17.5,474.1,budget envelope
+PCB_U42,E1G,Chassis,4e-05,1.5,-15.0,-21.0,474.2,budget envelope
+PCB_R79,E1G,Chassis,1.5e-05,0.06,-11.0,-21.0,473.825,budget envelope
+PCB_R80,E1G,Chassis,1.5e-05,0.06,-19.0,-21.0,473.825,budget envelope
+PCB_H5,E1G,Chassis,0.002,1,-114.0,83.0,474.6,budget envelope
+PCB_H6,E1G,Chassis,0.002,1,114.0,83.0,474.6,budget envelope
+PCB_H7,E1G,Chassis,0.002,1,-114.0,-83.0,474.6,budget envelope
+PCB_H8,E1G,Chassis,0.002,1,114.0,-83.0,474.6,budget envelope
+PCB_H9,E1G,Chassis,0.002,1,25.0,83.0,474.6,budget envelope
+PCB_H10,E1G,Chassis,0.002,1,25.0,-83.0,474.6,budget envelope
+PCB_C96,E1G,Chassis,2.5e-05,0.12,-36.5,-14.0,474.6,budget envelope
+PCB_C97,E1G,Chassis,2.5e-05,0.12,-40.0,-18.0,474.6,budget envelope
+PCB_U44,E1G,Chassis,4e-05,1.5,-79.0,-14.0,474.2,budget envelope
+PCB_U45,E1G,Chassis,4e-05,1.5,-74.5,-18.0,474.2,budget envelope
+PCB_R81,E1G,Chassis,1.5e-05,0.06,-83.0,-11.5,473.825,budget envelope
+PCB_R82,E1G,Chassis,1.5e-05,0.06,-70.5,-16.0,473.825,budget envelope
+PCB_R83,E1G,Chassis,1.5e-05,0.06,-83.5,-15.0,473.9,budget envelope
+PCB_R84,E1G,Chassis,1.5e-05,0.06,-79.0,-7.0,473.825,budget envelope
+PCB_R85,E1G,Chassis,1.5e-05,0.06,-75.0,-10.5,473.825,budget envelope
+PCB_R86,E1G,Chassis,1.5e-05,0.06,-87.5,-21.0,473.825,budget envelope
+PCB_R87,E1G,Chassis,1.5e-05,0.06,-87.5,-15.0,473.825,budget envelope
+PCB_R88,E1G,Chassis,1.5e-05,0.06,-67.5,-18.0,473.825,budget envelope
+PCB_C98,E1G,Chassis,2.5e-05,0.12,-90.5,-18.0,474.0,budget envelope
+PCB_C99,E1G,Chassis,2.5e-05,0.12,-83.0,-10.0,474.0,budget envelope
+PCB_C100,E1G,Chassis,2.5e-05,0.12,-1.0,24.5,474.0,budget envelope
+PCB_U46,E1G,Chassis,4e-05,1.5,11.5,44.5,474.2,budget envelope
+PCB_U47,E1G,Chassis,4e-05,1.5,11.5,40.5,474.2,budget envelope
+PCB_R89,E1G,Chassis,1.5e-05,0.06,6.5,38.0,473.9,budget envelope
+PCB_R90,E1G,Chassis,1.5e-05,0.06,15.5,40.0,473.825,budget envelope
+PCB_R91,E1G,Chassis,1.5e-05,0.06,6.5,35.0,473.9,budget envelope
+PCB_R92,E1G,Chassis,1.5e-05,0.06,15.5,38.0,473.825,budget envelope
+PCB_R93,E1G,Chassis,1.5e-05,0.06,15.0,36.0,473.825,budget envelope
+PCB_C101,E1G,Chassis,2.5e-05,0.12,16.0,43.5,474.0,budget envelope
+PCB_C102,E1G,Chassis,2.5e-05,0.12,16.0,34.5,474.0,budget envelope
+PCB_U43,E1G,Chassis,0.004,22,71.0,50.0,482.35,budget envelope
+PCB_C103,E1G,Chassis,2.5e-05,0.12,73.0,56.5,474.6,budget envelope
+PCB_C104,E1G,Chassis,2.5e-05,0.12,94.5,62.0,474.6,budget envelope
+PCB_R94,E1G,Chassis,1.5e-05,0.06,113.0,-52.5,473.95,budget envelope
+PCB_R95,E1G,Chassis,1.5e-05,0.06,87.5,-49.5,473.825,budget envelope
+PCB_R96,E1G,Chassis,1.5e-05,0.06,96.0,-44.0,473.825,budget envelope
+PCB_R97,E1G,Chassis,1.5e-05,0.06,19.5,84.0,473.825,budget envelope
+PCB_R98,E1G,Chassis,1.5e-05,0.06,-96.0,-69.5,473.825,budget envelope
+PCB_C105,E1G,Chassis,2.5e-05,0.12,-98.5,-66.0,474.0,budget envelope
+PCB_C106,E1G,Chassis,2.5e-05,0.12,-12.5,-24.0,474.0,budget envelope
+PCB_C107,E1G,Chassis,2.5e-05,0.12,-11.0,-22.5,474.0,budget envelope
+PCB_C108,E1G,Chassis,2.5e-05,0.12,-11.0,-19.5,474.0,budget envelope
+PCB_C109,E1G,Chassis,2.5e-05,0.12,-19.0,-22.5,474.0,budget envelope
+PCB_F12,E1G,Chassis,0.0012,3,-90.0,24.5,476.35,budget envelope
+PCB_R99,E1G,Chassis,1.5e-05,0.06,-106.0,-21.5,473.825,budget envelope
+PCB_U48,E1G,Chassis,4e-05,1.5,-103.0,24.5,474.2,budget envelope
+PCB_R100,E1G,Chassis,1.5e-05,0.06,-107.5,32.0,473.825,budget envelope
+PCB_R101,E1G,Chassis,1.5e-05,0.06,-107.5,30.5,473.825,budget envelope
+PCB_R102,E1G,Chassis,1.5e-05,0.06,-107.5,29.0,473.825,budget envelope
+PCB_R103,E1G,Chassis,1.5e-05,0.06,-110.5,32.0,473.825,budget envelope
+PCB_R104,E1G,Chassis,1.5e-05,0.06,-110.5,30.5,473.825,budget envelope
+PCB_R105,E1G,Chassis,1.5e-05,0.06,-108.5,27.5,473.825,budget envelope
+PCB_C110,E1G,Chassis,2.5e-05,0.12,-107.5,67.5,474.0,budget envelope
+PCB_C111,E1G,Chassis,2.5e-05,0.12,-107.5,69.0,474.0,budget envelope
+PCB_R106,E1G,Chassis,1.5e-05,0.06,8.5,17.0,473.825,budget envelope
+PCB_R107,E1G,Chassis,1.5e-05,0.06,-86.0,-13.0,473.825,budget envelope
+PCB_U49,E1G,Chassis,4e-05,1.5,-83.5,-18.0,474.2,budget envelope
+PCB_C112,E1G,Chassis,2.5e-05,0.12,-32.0,-18.5,474.0,budget envelope
+PCB_J29,E1G,Chassis,0.0018,2.5,100.5,-74.0,478.6,budget envelope
+PCB_D6,E1G,Chassis,0.0001,0.4,71.0,-54.0,474.6,budget envelope
+PCB_U50,E1G,Chassis,4e-05,1.5,11.0,52.0,474.1,budget envelope
+PCB_C113,E1G,Chassis,2.5e-05,0.12,16.0,33.0,474.0,budget envelope
+PCB_R108,E1G,Chassis,1.5e-05,0.06,44.0,-3.0,473.825,budget envelope
+PCB_R109,E1G,Chassis,1.5e-05,0.06,77.0,-3.5,473.825,budget envelope
+PCB_R110,E1G,Chassis,1.5e-05,0.06,47.0,-3.0,473.825,budget envelope
+PCB_R111,E1G,Chassis,1.5e-05,0.06,80.0,-3.5,473.825,budget envelope
+PCB_R112,E1G,Chassis,1.5e-05,0.06,41.0,-3.0,473.825,budget envelope
+PCB_R113,E1G,Chassis,1.5e-05,0.06,74.0,-3.5,473.825,budget envelope
+PCB_D7,E1G,Chassis,0.0001,0.4,39.0,9.5,474.6,budget envelope
+PCB_D8,E1G,Chassis,0.0001,0.4,47.0,-31.5,474.6,budget envelope
+PCB_D9,E1G,Chassis,0.0001,0.4,47.0,68.5,474.6,budget envelope
+PCB_U51,E1G,Chassis,4e-05,1.5,-49.0,-17.0,474.2,budget envelope
+PCB_C114,E1G,Chassis,2.5e-05,0.12,-11.0,-18.0,474.0,budget envelope
+PCB_Q17,E1G,Chassis,4e-05,0.5,-49.0,-21.0,474.2,budget envelope
+PCB_R114,E1G,Chassis,1.5e-05,0.06,-43.0,-14.0,473.95,budget envelope
+PCB_Q18,E1G,Chassis,4e-05,0.5,-44.5,-18.0,474.2,budget envelope
+PCB_R115,E1G,Chassis,1.5e-05,0.06,-53.5,-15.0,473.9,budget envelope
+PCB_U52,E1G,Chassis,4e-05,1.5,-49.0,-9.0,474.2,budget envelope
+PCB_C115,E1G,Chassis,2.5e-05,0.12,-5.5,-21.0,474.0,budget envelope
+PCB_F13,E1G,Chassis,0.0012,3,25.0,28.5,476.35,budget envelope
+PCB_U53,E1G,Chassis,0.002,15,43.0,27.0,479.6,budget envelope
+PCB_C116,E1G,Chassis,2.5e-05,0.12,54.0,31.0,474.0,budget envelope
+PCB_F14,E1G,Chassis,0.0012,3,65.0,-49.0,476.35,budget envelope
+PCB_U54,E1G,Chassis,0.002,15,47.0,-45.5,479.6,budget envelope
+PCB_C117,E1G,Chassis,2.5e-05,0.12,47.0,-51.0,474.0,budget envelope
+PCB_F15,E1G,Chassis,0.0012,3,-8.5,61.0,476.35,budget envelope
+PCB_U55,E1G,Chassis,0.002,15,52.5,62.0,479.6,budget envelope
+PCB_C118,E1G,Chassis,2.5e-05,0.12,38.0,86.5,474.0,budget envelope
+PCB_D10,E1G,Chassis,0.0021,3,95.0,-54.0,482.6,budget envelope
+PCB_D11,E1G,Chassis,0.0021,3,110.0,62.5,482.6,budget envelope
+PCB_D12,E1G,Chassis,0.0021,3,75.0,-22.0,482.6,budget envelope
+PCB_D4,E1G,Chassis,0.0021,3,110.0,70.5,482.6,budget envelope
+PCB_R116,E1G,Chassis,1.5e-05,0.06,101.5,55.5,473.825,budget envelope
+PCB_C119,E1G,Chassis,0.006,5,37.0,-13.0,484.6,budget envelope
+PCB_C121,E1G,Chassis,0.003,2,39.0,17.0,481.1,budget envelope
+PCB_C120,E1G,Chassis,0.006,5,88.0,40.0,484.6,budget envelope
+PCB_C122,E1G,Chassis,0.003,2,68.0,26.5,481.1,budget envelope
+PCB_U56,E1G,Chassis,4e-05,1.5,-74.5,-21.5,474.1,budget envelope
+PCB_U57,E1G,Chassis,4e-05,1.5,-79.0,-10.0,474.2,budget envelope
+PCB_C123,E1G,Chassis,2.5e-05,0.12,-70.5,-14.5,474.0,budget envelope
+PCB_C124,E1G,Chassis,2.5e-05,0.12,-79.0,-5.5,474.0,budget envelope
+PCB_D13,E1G,Chassis,0.0001,0.4,70.5,-65.5,474.6,budget envelope
+PCB_R117,E1G,Chassis,0.0005,1,44.5,-69.0,476.6,budget envelope
+PCB_C125,E1G,Chassis,0.006,5,84.5,-69.0,484.6,budget envelope
+PCB_U58,E1G,Chassis,4e-05,1.5,11.0,36.5,474.2,budget envelope
+PCB_C126,E1G,Chassis,2.5e-05,0.12,14.5,31.5,474.0,budget envelope
+PCB_U59,E1G,Chassis,4e-05,1.5,7.0,45.0,474.1,budget envelope
+PCB_C127,E1G,Chassis,2.5e-05,0.12,14.5,30.0,474.0,budget envelope
+PCB_U60,E1G,Chassis,4e-05,1.5,-8.0,48.0,474.2,budget envelope
+PCB_C128,E1G,Chassis,2.5e-05,0.12,14.5,28.5,474.0,budget envelope
+PCB_U61,E1G,Chassis,4e-05,1.5,6.0,52.0,474.1,budget envelope
+PCB_C129,E1G,Chassis,2.5e-05,0.12,11.5,31.0,474.0,budget envelope
+PCB_U62,E1G,Chassis,4e-05,1.5,-3.5,48.0,474.2,budget envelope
+PCB_C130,E1G,Chassis,2.5e-05,0.12,14.5,27.0,474.0,budget envelope
+PCB_TP16,E1G,Chassis,0.0,0,3.0,31.5,473.65,budget envelope
+PCB_TP17,E1G,Chassis,0.0,0,5.5,32.5,473.65,budget envelope
+PCB_TP18,E1G,Chassis,0.0,0,3.0,29.0,473.65,budget envelope
+PCB_TP19,E1G,Chassis,0.0,0,0.5,31.5,473.65,budget envelope
+PCB_TP20,E1G,Chassis,0.0,0,5.5,30.0,473.65,budget envelope
+PCB_TP21,E1G,Chassis,0.0,0,8.0,32.5,473.65,budget envelope
+PCB_TP22,E1G,Chassis,0.0,0,0.5,29.0,473.65,budget envelope
+PCB_TP23,E1G,Chassis,0.0,0,-2.0,31.5,473.65,budget envelope
+PCB_TP24,E1G,Chassis,0.0,0,10.5,33.0,473.65,budget envelope
+PCB_TP25,E1G,Chassis,0.0,0,5.5,27.5,473.65,budget envelope
+PCB_TP26,E1G,Chassis,0.0,0,8.0,30.0,473.65,budget envelope
+PCB_TP27,E1G,Chassis,0.0,0,-2.0,29.0,473.65,budget envelope
+PCB_U63,E1G,Chassis,4e-05,1.5,-47.0,-4.0,474.2,budget envelope
+PCB_R118,E1G,Chassis,1.5e-05,0.06,-45.5,-21.0,473.825,budget envelope
+PCB_R119,E1G,Chassis,1.5e-05,0.06,-66.5,-4.0,473.825,budget envelope
+PCB_R120,E1G,Chassis,1.5e-05,0.06,-45.5,-22.5,473.825,budget envelope
+PCB_R121,E1G,Chassis,1.5e-05,0.06,-66.5,-5.5,473.825,budget envelope
+PCB_C131,E1G,Chassis,2.5e-05,0.12,-57.5,-15.0,474.0,budget envelope
+PCB_Q19,E1G,Chassis,4e-05,0.5,75.5,40.0,474.2,budget envelope
+PCB_R122,E1G,Chassis,1.5e-05,0.06,89.0,30.5,473.825,budget envelope
+PCB_R123,E1G,Chassis,1.5e-05,0.06,83.0,30.5,473.825,budget envelope

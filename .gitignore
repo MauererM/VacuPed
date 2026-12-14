@@ -1,0 +1,11 @@
+/build/
+/.venv/
+/.local/
+__pycache__/
+*.pyc
+*.lck
+*.FCBak
+*.kicad_prl
+*-backups/
+.env*
+/cad/.pixi/

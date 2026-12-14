@@ -1,0 +1,27 @@
+{
+ "currency":"CHF",
+ "package_g_chf":{
+  "PI":[130,185],"NX":[245,1230],"XM":[12,85],"XE":[14,45],
+  "UWE":[70,165],"ULS":[37,110],"TSR":[4,22],"SIP":[2,15],
+  "TOLL":[1.8,6],"TO220":[2.1,3],"AXF":[1.6,3],"UMT":[1.2,3],
+  "BULK":[6,5],"CP":[3,3],"FILM":[3,2],"TIME":[1,1],"SHUNT":[0.7,6],
+  "XT30":[2.5,2],"XT60":[5,3],"TERM":[8,4],"FIX":[2,1],"ETH":[9,8],
+  "USB":[3,3],"TP":[0,0],"INA":[0.08,7],"IMU":[0.03,9],"MCU":[0.6,12],
+  "TEMP":[0.02,4],"SO8":[0.1,3],"POL":[0.9,14],"BUCK":[0.08,4],
+  "PULSE":[0.5,1],"SMC":[0.2,1],"L":[0.6,1],"AXIAL":[1,1],"D":[0.1,0.4]
+ },
+ "fallback_g_chf":{"J":[1.8,2.5],"U":[0.04,1.5],"C":[0.025,0.12],"R":[0.015,0.06],"Q":[0.04,0.5]},
+ "board":{"width_mm":238,"depth_mm":176,"thickness_mm":1.6,"layers":8,"foil_mm":0.035,"fill":0.60,"laminate_g_cm3":1.85,"copper_g_cm3":8.96,"bare_chf":210,"assembly_chf":260},
+ "extras_g_chf_xyz_mm_size_mm":[
+  ["Finish and solder",14,0,0,0,473,238,176,1],
+  ["External precharge and brake resistors",330,65,0,0,445,150,40,40],
+  ["Discharge resistor and thermal hardware",85,35,0,0,445,90,35,25],
+  ["Fan",35,20,0,0,475,50,50,15],
+  ["Pi Ethernet adapter and USB cable",32,0,0,0,470,50,20,12]
+ ],
+ "installed_chf":{"drive":500,"Battery":560,"CameraFront":450,"FrontLens":350,"FrontMountCable":50,"CameraRear":100,"LEDAllowance":15,"STL27Base":100,"Vacuum":190,"RemainingReserve":135},
+ "fabrication_chf":{"Tub":240,"Deck":65,"Thigh":125,"Yoke":85,"PushRod":24,"DuctShank":52,"RearBeam":36,"OuterCheek":38,"Fork":45,"Plenum":32},
+ "other_chf_per_part":{"fasteners":2,"service":5,"misc":5},
+ "external_charger_chf":150,
+ "energy":{"Wh":468,"capacity":0.8,"reserve":0.1,"drive_W":150,"vacuum_W":100,"duty":0.5,"aux_W":82.08,"loss_W":5,"low_V":39,"max_drive_A":60,"bms_A":60}
+}

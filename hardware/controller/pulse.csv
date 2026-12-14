@@ -1,0 +1,4 @@
+case,A,duration_ms,I2t_A2s,resistor_J
+precharge short,55.152,25,76.042,75.282
+brake held,30.458,100,92.768,176.26
+brake stuck at full charge,28.737,1000,825.806,1569.032

@@ -1,0 +1,10 @@
+{
+  "rises": 10,
+  "samples": 120901,
+  "rise_m": 1.8991128482869517,
+  "peak_torque_Nm": 16.718070222071926,
+  "peak_other_vertical_N": 0.0,
+  "peak_loop_residual_mm": 0.554322460451454,
+  "airborne_samples": 1,
+  "samples_at_limit": 0
+}

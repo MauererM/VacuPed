@@ -1,0 +1,6 @@
+(footprint "MR_J25" (version 20240108)(generator "pcbnew")(layer "F.Cu")(descr "E1G JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal / preliminary")(property "Reference" "REF**" (at 0 -4.00 0)(layer "F.Fab")(effects(font(size .75 .75)(thickness .12))))(property "Value" "Two closed when empty"(at 0 0 0)(layer "F.Fab")(hide yes)(effects(font(size .75 .75)(thickness .12))))(fp_rect(start -4.250 -3.000)(end 4.250 3.000)(stroke(width 0.1)(type default))(fill none)(layer "F.Fab"))(fp_rect(start -4.400 -3.150)(end 4.400 3.150)(stroke(width 0.05)(type default))(fill none)(layer "F.CrtYd"))(pad "1" smd rect (at 1.87500 1.60000)(size 0.6 1.7)(layers "F.Cu" "F.Paste" "F.Mask") )
+(pad "2" smd rect (at 0.62500 1.60000)(size 0.6 1.7)(layers "F.Cu" "F.Paste" "F.Mask") )
+(pad "3" smd rect (at -0.62500 1.60000)(size 0.6 1.7)(layers "F.Cu" "F.Paste" "F.Mask") )
+(pad "4" smd rect (at -1.87500 1.60000)(size 0.6 1.7)(layers "F.Cu" "F.Paste" "F.Mask") )
+(pad "" smd rect (at 3.72500 -1.60000)(size 1 2.7)(layers "F.Cu" "F.Paste" "F.Mask") )
+(pad "" smd rect (at -3.72500 -1.60000)(size 1 2.7)(layers "F.Cu" "F.Paste" "F.Mask") )(model "${KIPRJMOD}/models/J25.wrl"(offset(xyz 0 0 0))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))

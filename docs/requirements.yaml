@@ -1,0 +1,26 @@
+# Architect directions from the design conversation, backfilled 2026-12-13.
+# These describe intent. No test result or procurement approval is implied.
+owner: Chief system architect
+requirements:
+  SYS-01: [ "12 DoF, twelve maxon HEJ 50 drives, 48 V battery, 10–12 kg complete", "Weigh assembled robot and inspect electrical architecture" ]
+  SYS-02: [ "One hour at 80% battery capacity with 10% reserve. Budget 100 W suction at 50% duty", "Log representative mission energy" ]
+  SYS-03: [ "Six years walking one hour per weekday", "Check fatigue spectrum and wear tests over approximately 1560 h" ]
+  LOC-01: [ "Climb straight and spiral stairs. Spiral OD 2000 mm, column OD 350 mm, rise 190 mm, 19 steps per turn", "Check ascent and descent, foot contacts, clearances and stability throughout transfers" ]
+  LOC-02: [ "Allow simultaneous deep folding and stable passive parking with drives off, no struts", "Check lowering, stops, contact loads, tipping and recovery" ]
+  CLN-01: [ "Either front foot can sweep while three feet support the robot, including on stairs. Body may shift but no walking during a sweep", "Check support and contact while sweeping with each side" ]
+  CLN-02: [ "One common flat sole for support and sweeping on hard floors and low-pile carpet. Passive pitch and roll, no load through a hose", "Measure contact, leakage and drag across combined angles" ]
+  CLN-03: [ "Front shank suction passage 3–4 cm², flexible hose above the shank", "Check minimum free area, bend radius and airflow" ]
+  VIS-01: [ "Front and rear wide-angle imaging with global shutters. No downward 3D cameras", "Verify shutter mode, usable field and occlusion" ]
+  VIS-02: [ "Detect 2 mm crumbs 20–40 cm ahead with front camera. Downward tilt allowed", "Test calibrated targets and real crumbs at 20, 30 and 40 cm on both surfaces" ]
+  VIS-03: [ "Rear camera for navigation and obstacle detection only", "Test reverse approach and blind zones" ]
+  NAV-01: [ "Indoor LiDAR for SLAM, localization and basic obstacle avoidance, up to about 20 m", "Verify map and localization performance" ]
+  CTL-01: [ "400 Hz neural policy and approximately 400 Hz state estimation, stable EtherCAT master", "Measure deadlines and bus timing under full load" ]
+  VIS-04: [ "30 fps neural vision", "Benchmark real models during concurrent locomotion and SLAM" ]
+  NAV-02: [ "Retain STL-27L, 10 Hz scan correction and 30 Hz fused localization", "Check timestamped scans and pose publication" ]
+  COM-01: [ "Onboard Wi-Fi", "Exercise wireless traffic during mission benchmark" ]
+  PWR-01: [ "External charger with onboard BMS and charge port", "Verify charging and protection with selected pack" ]
+  PWR-02: [ "E1 single Jetson carrier, four layers preferred, eight if required. Keep K CAD unchanged", "Check placement, return paths, impedance, DC heating and K hashes" ]
+  PWR-03: [ "Common bus for 12 drives, MOSFET isolation, resistor precharge, emergency chopper, no drive contactor or hot-swap IC", "Verify DC-link transients with pack blocked and MCU held reset" ]
+  PWR-04: [ "Latching non-safety-rated drive stop, retain auxiliaries, deliberate rearm. Charger plug hard-inhibits drives and vacuum", "Interrupt both paths during each state and with controller stalled" ]
+  PWR-05: [ "STM32 supervises momentary power, orderly Linux halt and standby. Monitor tub temperature", "Exercise both computer handshakes, sequencing, standby drain and heat soak" ]
+  PWR-06: [ "Top-side major components including Jetson, only small SMD underneath. Use solid-state vacuum switching and custom illumination DC/DC", "Check installed heights, cooling, blower faults and camera illumination current" ]

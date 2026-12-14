@@ -1,0 +1,5 @@
+numpy==2.2.6
+scipy==1.15.3
+mujoco==3.3.7
+casadi==3.7.2
+PyYAML==6.0.2
