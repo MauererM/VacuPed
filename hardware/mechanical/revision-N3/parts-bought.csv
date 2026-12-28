@@ -1,0 +1,22 @@
+Item,Qty per robot,Note
+maxon HEJ 50 drive,12,Existing choice
+"Flanged polymer bearing 12/14 x 15, flange 20 x 1",8,Knee. Static pressure rating about 80 MPa or more
+"Flanged polymer bearing 6/8 x 6, flange 11",8,Ankle; ream flange to fit
+"Hardened dowel 6 m6 with 9 mm head, 10 to 12 mm long",8,"Ankle pins, turned from dowel stock"
+"Screw M4 x 40, titanium grade 5",32,Hip spacer
+Screw M4 x 16 low head,32,Hip bracket to hip-roll drive
+Screw M4 x 12,24,"Hip bracket ring, outer"
+Screw M4 x 16,24,Inner thigh plate to knee drive
+Screw M4 x 8 low head,24,"Body end wall to hip-roll drive, 6 mm into the drive: confirm against the drive drawing"
+Screw M5 x 12 with washer,8,"Knee shaft, thread lock, about 4 kN preload"
+"Thrust washer 12.3/20 x 1, polymer",4,"Knee, inner side"
+"Suction hose 22/24, about 530 mm",2,Tightest bend in use about 65 mm
+Rivet nut and screw M3 x 8 low head,26 of each,Body cover to body
+"Aluminium spacer 6 mm round, M3, 85 mm long",4,Controller board posts
+Screw M3 x 8 low head,8,Board posts
+"Hook and loop strap 20 mm, about 250 mm",2,Battery
+Rivet nut and screw M3 x 8,8 of each,Camera brackets
+"Global shutter colour camera, 5 MP, 2.74 µm, 4 mm M12 lens, about 38 x 38 mm",1,Front. Confirm module size before printing the pod
+"Global shutter camera, 2 MP, about 90 degrees wide, 38 x 38 mm",1,Rear
+LED bar 37 x 6 mm,1,Front pod
+"Battery, vacuum unit, LiDAR, controller board",1 each,Unchanged

@@ -1,0 +1,23 @@
+No,Part,Qty,Material,Make,Finish,Mass g each,STEP,DXF
+N3-01,thigh_inner_plate,2 + 2 mirrored,"EN AW-7075 T6, 6 mm","Waterjet or laser, then ream the knee bore","Anodise, mask nothing",124.2,step/thigh_inner_plate.step,dxf/thigh_inner_plate.dxf
+N3-02,thigh_outer_plate,2 + 2 mirrored,"EN AW-7075 T6, 5 mm","Waterjet or laser, then ream the knee bore",Anodise,49.1,step/thigh_outer_plate.step,dxf/thigh_outer_plate.dxf
+N3-03,hip_spacer,4,"EN AW-7075 T6, bar 40 mm",Turn and drill,Anodise,52.7,step/hip_spacer.step,
+N3-04,knee_shaft,4,"EN AW-7075 T6, bar 12 mm","Turn, tap M5 both ends","Hard anodise 25 to 40 µm, grind the 12 mm journal to 12 h7 after coating",14.8,step/knee_shaft.step,
+N3-05,hip_bracket,2 + 2 mirrored,"EN AW-6082 T6, 5 mm","Laser cut, two 90 degree bends, inside radius 12",Anodise,113.2,step/hip_bracket.step,
+N3-06,hip_doubler,2 + 2 mirrored,"EN AW-7075 T6, 4 mm",Waterjet or laser,Anodise,18.5,step/hip_doubler.step,dxf/hip_doubler.dxf
+N3-07,ankle_ring,2,EN AW-7075 T6,"Turn, cross-drill",Anodise,14.0,step/ankle_ring.step,
+N3-08,knee_sleeve,4,"EN AW-7075 T6, tube",Turn,None on the outside: bonded,6.9,step/knee_sleeve.step,
+N3-09,rod_bushing,4,EN AW-7075 T6,"Turn, tap M6","Anodise, mask the outside",5.8,step/rod_bushing.step,
+N3-10,body_tray,1,"EN AW-5083 H32, 2 mm","Laser cut, 8 main bends and 4 small tabs, inside radius 4, blank supplied as DXF with bend lines",Anodise or bare; mask the drive seats,717.2,step/body_tray.step,dxf/body_tray.dxf
+N3-11,body_cover,1,"EN AW-5754 H22, 0.8 mm","Laser cut, two deep sides and two short rims folded",Powder coat outside,352.2,step/body_cover.step,
+N3-12,knee_pad_front,1 + 1 mirrored,"TPU, 60 Shore D",3D print,None,11.7,step/knee_pad_front.step,
+N3-13,knee_pad_rear,1 + 1 mirrored,"TPU, 60 Shore D",3D print,None,8.2,step/knee_pad_rear.step,
+N3-14,camera_bracket,2,"EN AW-5754 H22, 1.5 mm","Laser cut, two bends R1.5",Anodise black,22.8,step/camera_bracket.step,
+N3-15,foot_sole,"2, plus spares","Polyurethane sheet 85 to 90 Shore A, 3 mm",Waterjet or die cut,None,22.9,step/foot_sole.step,dxf/foot_sole.dxf
+N3-16,foot_body,2,"PA12, multi jet fusion or laser sintering",3D print,"Vapour smooth, seal inside",54.8,step/foot_body.step,
+N3-17,front_shank,1 + 1 mirrored,"PA12, multi jet fusion or laser sintering","3D print in one piece. The duct is open at both ends, so powder can be blown out","Vapour smooth, seal the duct",189.1,step/front_shank.step,
+N3-18,rear_shank,1 + 1 mirrored,"PA12, multi jet fusion or laser sintering","3D print, blow powder out through the 10 mm drain",Vapour smooth,114.6,step/rear_shank.step,
+N3-19,bellows,"2, plus spares","Silicone or TPU, 60 Shore A","Mould straight, 20 mm bore, 23.1 mm cuffs",None,6.6,step/bellows.step,
+N3-20,camera_pod,2,"PA12, multi jet fusion or laser sintering",3D print,Black,14.6,step/camera_pod.step,
+N3-21,camera_cover,2,"PA12, multi jet fusion or laser sintering",3D print,Black,4.1,step/camera_cover.step,
+N3-22,camera_window,2,"PMMA, 1.5 mm",Laser cut,Anti-reflective film if glare shows in tests,1.6,step/camera_window.step,dxf/camera_window.dxf
