@@ -31,4 +31,16 @@ The [ledger](../budgets/ledger.csv) replaces 905 g of legacy compute, power and 
 | CTL-01, COM-01, NAV-01–02 | Benchmark 400 Hz loops with Wi-Fi traffic, EtherCAT jitter, learned policy and estimator against simulated truth | Current climb uses perfect pose and prescribed gait |
 | VIS-01–04 | Test 2 mm targets, rolling versus global exposure, LED and real 30 fps models | Open |
 
+### Effect of the revision N3 proposal
+
+[Revision N3](revision-n3.md) changes the mechanics only. It closes none of the rows above.
+
+| IDs | Change in N3 | Still open |
+|---|---|---|
+| SYS-01, SYS-03 | 15.994 kg estimate. Strength at a 100 mm drop and fatigue over 5.6 million cycles checked by analysis | Weighing, fatigue tests, fatigue at the body's drive holes |
+| LOC-01 | Ten rises repeated with new geometry and mass | Needs sole grip of about 0.8 and stiffer tracking. Descent, straight stairs |
+| LOC-02 | Lowering, rest and standing up simulated on knee pads | HAA drives must hold. Passive parking not met |
+| CLN-01–03 | Flat sole, 3.1 cm² minimum passage | Carpet, leakage, bellows life, three-foot sweep |
+| VIS-01–04 | Tilting pods front and rear | Camera selection and all optical tests |
+
 Start with measured mass and a protection review. Present architecture tradeoffs for approval before changing baseline geometry.
