@@ -50,4 +50,27 @@ The columns of build/run-telemetry.npy are zero-based. The twelve channels follo
 | 54–56 | Base position, m |
 | 57 | Largest linkage constraint residual, m |
 
+## Revision N3 proposal
+
+These commands work in build/N3/run and leave the L baseline untouched. They need only the locked Python environment.
+
+```bash
+python tools/revision_n3.py climb 10
+python tools/revision_n3.py stand
+python tools/revision_n3.py trot
+```
+
+[Reference results](trial-n3.json) for the climb use KP 600, KD 8 and CORR 0.9 as defaults. The trot is a demonstration with known state. Many other settings fall.
+
+To rebuild the geometry install CadQuery 2.8.0, SciPy, ezdxf and Matplotlib in a separate Python environment.
+
+```bash
+cd hardware/mechanical/revision-N3/source
+python assembly.py     # BReps and structure.json in build/N3
+python collision.py    # collision hulls in simulation/revision-N3/template.xml
+python drawings.py     # STEP, DXF, drawings and parts lists in build/N3/release, needs a display or xvfb-run
+```
+
+After a geometry change copy build/N3/structure.json and the release files to hardware/mechanical/revision-N3/, update the checksums and rerun the climb. No FreeCAD assembly exists for N3.
+
 For reviewed budget changes edit the inputs, run `python tools/budget.py`, inspect the differences, then update budgets/ledger.csv and budgets/summary.json from build/. Rerun all affected checks and record the impact. Keep generated telemetry out of Git.

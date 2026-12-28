@@ -40,3 +40,15 @@ Concise backfill from the architect's design conversation through 2026-12-13. Se
 - D11 · VIS-01 / VIS-02. Global shutter was reconsidered. Retain the existing budget assumption until exposure, motion blur, LED flicker and a rolling-shutter comparison are reviewed. The LED remains a mass allowance only.
 - D12 · LOC-01. Retain the known-map ascent as a regression. The 28 Nm experimental ceiling is for simulation sensitivity only. Earlier clips and the 13 Nm screen do not establish a thermal operating envelope.
 - D13 · Distribution. Architect authorized redistribution of the maxon STEP and exact assemblies, and CHF 500 per drive as a planning figure. Only these exceptions apply to supplier material in this release. Private review precedes publication.
+
+## Revision N3 proposal · 2026-12-28
+
+Directions given in the N3 design conversation. The chief system architect confirms them by merging. Until then L remains the reference.
+
+- D14 · SYS-01. Mass budget relaxed from 10–12 kg to 15–16 kg for N3, with lightweight design still the aim. Requirement SYS-01 keeps its original text until this is confirmed.
+- D15 · SYS-01. A 100 mm drop is the design load case. HEJ 50 housings may carry load between both faces.
+- D16 · CLN-02. The foot must work on carpet and have a flat underside. The bellows is glued at both ends and carries no load. Supersedes the ball joint of L.
+- D17 · LOC-02. The main body is one bent sheet of aluminium. HAA drives bolt directly to it, with no internal reinforcement. Supersedes the printed tub of D02.
+- P05 · SYS-01. Proposed: flat laser or waterjet cut thigh plates, folded hip bracket with a flat doubler, one-piece printed front shank with a single open duct.
+- P06 · LOC-02. Proposed: knee pads for the resting pose. The four HAA drives still have to hold, so passive parking with all drives off is not met.
+- P07 · VIS-01, VIS-02. Proposed: one tilting camera pod design for front and rear. The camera itself is a placeholder of about 38 × 38 mm. No product is selected.
